@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "665663501174",
+    "firebase_url": "https://workapp-6774b-default-rtdb.firebaseio.com",
+    "project_id": "workapp-6774b",
+    "storage_bucket": "workapp-6774b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665663501174:android:6dfc090f3b05b93a8d0057",
+        "android_client_info": {
+          "package_name": "com.mycompany.workapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "665663501174-oh0frpsrsr2b3i9akvms3c8blmh8lifr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM-0N_N5QcbdFeqdK-Ljemm4QRYFWtyTE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "665663501174-oh0frpsrsr2b3i9akvms3c8blmh8lifr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "665663501174-v9rd7fktfj9cvdts2sh93ifh7jl1alu8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.workapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
