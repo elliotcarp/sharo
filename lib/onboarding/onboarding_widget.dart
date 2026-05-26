@@ -78,7 +78,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 20.0, 0.0, 0.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 20.0, 0.0, 0.0),
                 child: Text(
                   'Welcome to Sharo',
                   style: FlutterFlowTheme.of(context).titleLarge.override(
@@ -99,7 +99,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 40.0, 0.0, 0.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 40.0, 0.0, 0.0),
                 child: Row(
                   mainAxisSize: MainAxisSize.max,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -109,9 +109,9 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
                         Align(
-                          alignment: AlignmentDirectional(0.0, 0.0),
+                          alignment: const AlignmentDirectional(0.0, 0.0),
                           child: Stack(
-                            alignment: AlignmentDirectional(1.0, 1.0),
+                            alignment: const AlignmentDirectional(1.0, 1.0),
                             children: [
                               StreamBuilder<List<UsersRecord>>(
                                 stream: queryUsersRecord(
@@ -170,7 +170,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                 },
                               ),
                               Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: FlutterFlowIconButton(
                                   borderColor:
                                       FlutterFlowTheme.of(context).primary,
@@ -257,20 +257,20 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                             ],
                           ),
                         ),
-                      ].divide(SizedBox(width: 20.0)),
+                      ].divide(const SizedBox(width: 20.0)),
                     ),
-                  ].divide(SizedBox(width: 70.0)),
+                  ].divide(const SizedBox(width: 70.0)),
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 40.0, 0.0, 40.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 40.0, 0.0, 40.0),
                 child: Column(
                   mainAxisSize: MainAxisSize.max,
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: [
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       child: TextFormField(
                         controller: _model.displayNameTextController,
                         focusNode: _model.displayNameFocusNode,
@@ -349,7 +349,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           ),
                           filled: true,
                           fillColor: FlutterFlowTheme.of(context).primary,
-                          contentPadding: EdgeInsetsDirectional.fromSTEB(
+                          contentPadding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 20.0, 20.0, 20.0),
                         ),
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -379,7 +379,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       child: TextFormField(
                         controller: _model.usernameTextController,
                         focusNode: _model.usernameFocusNode,
@@ -458,7 +458,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           ),
                           filled: true,
                           fillColor: FlutterFlowTheme.of(context).primary,
-                          contentPadding: EdgeInsetsDirectional.fromSTEB(
+                          contentPadding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 20.0, 20.0, 20.0),
                         ),
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -488,7 +488,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       child: TextFormField(
                         controller: _model.schoolOnboardingTextController,
                         focusNode: _model.schoolOnboardingFocusNode,
@@ -567,7 +567,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           ),
                           filled: true,
                           fillColor: FlutterFlowTheme.of(context).primary,
-                          contentPadding: EdgeInsetsDirectional.fromSTEB(
+                          contentPadding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 20.0, 20.0, 20.0),
                         ),
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -598,7 +598,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       child: TextFormField(
                         controller: _model.bioOnboardingTextController,
                         focusNode: _model.bioOnboardingFocusNode,
@@ -677,7 +677,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           ),
                           filled: true,
                           fillColor: FlutterFlowTheme.of(context).primary,
-                          contentPadding: EdgeInsetsDirectional.fromSTEB(
+                          contentPadding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 20.0, 20.0, 20.0),
                         ),
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -710,12 +710,12 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                 ),
               ),
               Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 70.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 70.0, 0.0, 0.0),
                   child: FFButtonWidget(
                     onPressed: () async {
-                      var _shouldSetState = false;
+                      var shouldSetState = false;
 
                       await currentUserReference!.update(createUsersRecordData(
                         displayName: _model.displayNameTextController.text,
@@ -738,7 +738,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           );
                         }(),
                       );
-                      _shouldSetState = true;
+                      shouldSetState = true;
                       if ((_model.usernameexists != null &&
                               (_model.usernameexists)!.isNotEmpty) ==
                           true) {
@@ -750,12 +750,12 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                 color: FlutterFlowTheme.of(context).primaryText,
                               ),
                             ),
-                            duration: Duration(milliseconds: 4000),
+                            duration: const Duration(milliseconds: 4000),
                             backgroundColor:
                                 FlutterFlowTheme.of(context).secondary,
                           ),
                         );
-                        if (_shouldSetState) safeSetState(() {});
+                        if (shouldSetState) safeSetState(() {});
                         return;
                       } else {
                         await currentUserReference!
@@ -766,14 +766,11 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                         // read user document
                         _model.currentuser = await UsersRecord.getDocumentOnce(
                             currentUserReference!);
-                        _shouldSetState = true;
+                        shouldSetState = true;
                       }
 
-                      if ((currentUserDisplayName != null &&
-                              currentUserDisplayName != '') &&
-                          (valueOrDefault(currentUserDocument?.username, '') !=
-                                  null &&
-                              valueOrDefault(
+                      if ((currentUserDisplayName != '') &&
+                          (valueOrDefault(
                                       currentUserDocument?.username, '') !=
                                   '')) {
                         // set up user leaderboard
@@ -811,7 +808,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                   friendreference: currentUserReference,
                                 ),
                                 leaderboardRecordReference);
-                        _shouldSetState = true;
+                        shouldSetState = true;
                         // set user leaderboard refference
 
                         await currentUserReference!
@@ -847,7 +844,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                           .titleMedium
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFFD62121),
+                                    color: const Color(0xFFD62121),
                                     letterSpacing: 0.0,
                                     fontWeight: FlutterFlowTheme.of(context)
                                         .titleMedium
@@ -858,22 +855,22 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                   ),
                               textAlign: TextAlign.center,
                             ),
-                            duration: Duration(milliseconds: 3600),
+                            duration: const Duration(milliseconds: 3600),
                             backgroundColor:
                                 FlutterFlowTheme.of(context).primary,
                           ),
                         );
                       }
 
-                      if (_shouldSetState) safeSetState(() {});
+                      if (shouldSetState) safeSetState(() {});
                     },
                     text: 'Next',
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
                       color: Colors.black,
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
@@ -895,7 +892,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                     .fontStyle,
                               ),
                       elevation: 0.0,
-                      borderSide: BorderSide(
+                      borderSide: const BorderSide(
                         color: Colors.white,
                         width: 2.0,
                       ),

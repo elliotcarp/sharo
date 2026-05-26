@@ -83,14 +83,14 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       refreshListenable: appStateNotifier,
       navigatorKey: appNavigatorKey,
       errorBuilder: (context, state) =>
-          appStateNotifier.loggedIn ? HomeWidget() : AuthentificationWidget(),
+          appStateNotifier.loggedIn ? const HomeWidget() : const AuthentificationWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
           path: '/',
           builder: (context, _) => appStateNotifier.loggedIn
-              ? HomeWidget()
-              : AuthentificationWidget(),
+              ? const HomeWidget()
+              : const AuthentificationWidget(),
         ),
         FFRoute(
           name: EditProfileWidget.routeName,
@@ -105,57 +105,57 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
         FFRoute(
           name: StartWidget.routeName,
           path: StartWidget.routePath,
-          builder: (context, params) => StartWidget(),
+          builder: (context, params) => const StartWidget(),
         ),
         FFRoute(
           name: AuthentificationWidget.routeName,
           path: AuthentificationWidget.routePath,
-          builder: (context, params) => AuthentificationWidget(),
+          builder: (context, params) => const AuthentificationWidget(),
         ),
         FFRoute(
           name: ProfileWidget.routeName,
           path: ProfileWidget.routePath,
-          builder: (context, params) => ProfileWidget(),
+          builder: (context, params) => const ProfileWidget(),
         ),
         FFRoute(
           name: AddFriendsWidget.routeName,
           path: AddFriendsWidget.routePath,
-          builder: (context, params) => AddFriendsWidget(),
+          builder: (context, params) => const AddFriendsWidget(),
         ),
         FFRoute(
           name: FriendsListWidget.routeName,
           path: FriendsListWidget.routePath,
-          builder: (context, params) => FriendsListWidget(),
+          builder: (context, params) => const FriendsListWidget(),
         ),
         FFRoute(
           name: RankingsWidget.routeName,
           path: RankingsWidget.routePath,
-          builder: (context, params) => RankingsWidget(),
+          builder: (context, params) => const RankingsWidget(),
         ),
         FFRoute(
           name: DisplayNameWidget.routeName,
           path: DisplayNameWidget.routePath,
-          builder: (context, params) => DisplayNameWidget(),
+          builder: (context, params) => const DisplayNameWidget(),
         ),
         FFRoute(
           name: UsernameWidget.routeName,
           path: UsernameWidget.routePath,
-          builder: (context, params) => UsernameWidget(),
+          builder: (context, params) => const UsernameWidget(),
         ),
         FFRoute(
           name: SchoolWidget.routeName,
           path: SchoolWidget.routePath,
-          builder: (context, params) => SchoolWidget(),
+          builder: (context, params) => const SchoolWidget(),
         ),
         FFRoute(
           name: BioWidget.routeName,
           path: BioWidget.routePath,
-          builder: (context, params) => BioWidget(),
+          builder: (context, params) => const BioWidget(),
         ),
         FFRoute(
           name: OnboardingWidget.routeName,
           path: OnboardingWidget.routePath,
-          builder: (context, params) => OnboardingWidget(),
+          builder: (context, params) => const OnboardingWidget(),
         ),
         FFRoute(
           name: UsersprofileWidget.routeName,
@@ -184,17 +184,17 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
         FFRoute(
           name: StatsWidget.routeName,
           path: StatsWidget.routePath,
-          builder: (context, params) => StatsWidget(),
+          builder: (context, params) => const StatsWidget(),
         ),
         FFRoute(
           name: HomeWidget.routeName,
           path: HomeWidget.routePath,
-          builder: (context, params) => HomeWidget(),
+          builder: (context, params) => const HomeWidget(),
         ),
         FFRoute(
           name: TimerWidget.routeName,
           path: TimerWidget.routePath,
-          builder: (context, params) => TimerWidget(),
+          builder: (context, params) => const TimerWidget(),
         ),
         FFRoute(
           name: TakeAPicWidget.routeName,
@@ -223,32 +223,32 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
         FFRoute(
           name: EchoesWidget.routeName,
           path: EchoesWidget.routePath,
-          builder: (context, params) => EchoesWidget(),
+          builder: (context, params) => const EchoesWidget(),
         ),
         FFRoute(
           name: ActivitiesWidget.routeName,
           path: ActivitiesWidget.routePath,
-          builder: (context, params) => ActivitiesWidget(),
+          builder: (context, params) => const ActivitiesWidget(),
         ),
         FFRoute(
           name: FriendsrequestsWidget.routeName,
           path: FriendsrequestsWidget.routePath,
-          builder: (context, params) => FriendsrequestsWidget(),
+          builder: (context, params) => const FriendsrequestsWidget(),
         ),
         FFRoute(
           name: NewcommentsWidget.routeName,
           path: NewcommentsWidget.routePath,
-          builder: (context, params) => NewcommentsWidget(),
+          builder: (context, params) => const NewcommentsWidget(),
         ),
         FFRoute(
           name: NewSessionLikesWidget.routeName,
           path: NewSessionLikesWidget.routePath,
-          builder: (context, params) => NewSessionLikesWidget(),
+          builder: (context, params) => const NewSessionLikesWidget(),
         ),
         FFRoute(
           name: NewCommentsLikeWidget.routeName,
           path: NewCommentsLikeWidget.routePath,
-          builder: (context, params) => NewCommentsLikeWidget(),
+          builder: (context, params) => const NewCommentsLikeWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -484,7 +484,7 @@ class TransitionInfo {
   final Duration duration;
   final Alignment? alignment;
 
-  static TransitionInfo appDefault() => TransitionInfo(hasTransition: false);
+  static TransitionInfo appDefault() => const TransitionInfo(hasTransition: false);
 }
 
 class RootPageContext {

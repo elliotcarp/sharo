@@ -102,7 +102,7 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                         },
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             30.0, 30.0, 0.0, 40.0),
                         child: Text(
                           'Username',
@@ -129,9 +129,9 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 20.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -139,19 +139,19 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                             hoverColor: Colors.transparent,
                             highlightColor: Colors.transparent,
                             onTap: () async {
-                              var _shouldSetState = false;
+                              var shouldSetState = false;
                               if (_model.usernameInputTextController.text ==
                                   '') {
                                 ScaffoldMessenger.of(context).showSnackBar(
                                   SnackBar(
-                                    content: Text(
+                                    content: const Text(
                                       'Enter an username',
                                       style: TextStyle(
                                         color: Color(0xFFA81D1D),
                                       ),
                                       textAlign: TextAlign.center,
                                     ),
-                                    duration: Duration(milliseconds: 2250),
+                                    duration: const Duration(milliseconds: 2250),
                                     backgroundColor:
                                         FlutterFlowTheme.of(context).primary,
                                   ),
@@ -167,7 +167,7 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                                   ),
                                   limit: 1,
                                 );
-                                _shouldSetState = true;
+                                shouldSetState = true;
                                 if ((_model.usernameexists != null &&
                                         (_model.usernameexists)!.isNotEmpty) ==
                                     true) {
@@ -180,13 +180,13 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                                               .primaryText,
                                         ),
                                       ),
-                                      duration: Duration(milliseconds: 4000),
+                                      duration: const Duration(milliseconds: 4000),
                                       backgroundColor:
                                           FlutterFlowTheme.of(context)
                                               .secondary,
                                     ),
                                   );
-                                  if (_shouldSetState) safeSetState(() {});
+                                  if (shouldSetState) safeSetState(() {});
                                   return;
                                 } else {
                                   // update username
@@ -207,7 +207,7 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                                 }
                               }
 
-                              if (_shouldSetState) safeSetState(() {});
+                              if (shouldSetState) safeSetState(() {});
                             },
                             child: Text(
                               'Save',
@@ -238,7 +238,7 @@ class _UsernameWidgetState extends State<UsernameWidget> {
                       ),
                     ],
                   ),
-                  Container(
+                  SizedBox(
                     width: 360.0,
                     child: TextFormField(
                       controller: _model.usernameInputTextController ??=

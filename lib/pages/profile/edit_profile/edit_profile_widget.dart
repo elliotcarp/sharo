@@ -102,7 +102,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: const AlignmentDirectional(0.0, 0.0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -121,7 +121,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                           },
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 30.0, 0.0, 40.0),
                           child: Text(
                             'Edit Profile',
@@ -165,7 +165,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 0.0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -175,9 +175,9 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                           children: [
                             Align(
-                              alignment: AlignmentDirectional(0.0, 0.0),
+                              alignment: const AlignmentDirectional(0.0, 0.0),
                               child: Stack(
-                                alignment: AlignmentDirectional(1.0, 1.0),
+                                alignment: const AlignmentDirectional(1.0, 1.0),
                                 children: [
                                   ClipRRect(
                                     borderRadius: BorderRadius.circular(75.0),
@@ -197,7 +197,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                     ),
                                   ),
                                   Align(
-                                    alignment: AlignmentDirectional(0.0, 0.0),
+                                    alignment: const AlignmentDirectional(0.0, 0.0),
                                     child: FlutterFlowIconButton(
                                       borderColor:
                                           FlutterFlowTheme.of(context).primary,
@@ -295,19 +295,19 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                 ],
                               ),
                             ),
-                          ].divide(SizedBox(width: 20.0)),
+                          ].divide(const SizedBox(width: 20.0)),
                         ),
-                      ].divide(SizedBox(width: 70.0)),
+                      ].divide(const SizedBox(width: 70.0)),
                     ),
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 20.0, 0.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 20.0, 0.0, 0.0),
                     child: Column(
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 0.0, 0.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -318,7 +318,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                               context.pushNamed(
                                 DisplayNameWidget.routeName,
                                 extra: <String, dynamic>{
-                                  '__transition_info__': TransitionInfo(
+                                  '__transition_info__': const TransitionInfo(
                                     hasTransition: true,
                                     transitionType:
                                         PageTransitionType.rightToLeft,
@@ -330,7 +330,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                               mainAxisSize: MainAxisSize.max,
                               children: [
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Column(
                                     mainAxisSize: MainAxisSize.max,
                                     crossAxisAlignment:
@@ -374,12 +374,12 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                           ),
                                           Padding(
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     20.0, 0.0, 0.0, 0.0),
                                             child: Text(
                                               valueOrDefault<String>(
                                                 editProfileUsersRecord
-                                                    ?.displayName,
+                                                    .displayName,
                                                 'Display name',
                                               ),
                                               style:
@@ -425,7 +425,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             ),
                           ),
                         ),
-                        SizedBox(
+                        const SizedBox(
                           width: 1000.0,
                           child: Divider(
                             thickness: 1.0,
@@ -440,7 +440,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                     children: [
                       Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                            const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                         child: InkWell(
                           splashColor: Colors.transparent,
                           focusColor: Colors.transparent,
@@ -450,7 +450,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             context.pushNamed(
                               UsernameWidget.routeName,
                               extra: <String, dynamic>{
-                                '__transition_info__': TransitionInfo(
+                                '__transition_info__': const TransitionInfo(
                                   hasTransition: true,
                                   transitionType:
                                       PageTransitionType.rightToLeft,
@@ -462,7 +462,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             mainAxisSize: MainAxisSize.max,
                             children: [
                               Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -503,15 +503,15 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                         ),
                                         Align(
                                           alignment:
-                                              AlignmentDirectional(0.0, 0.0),
+                                              const AlignmentDirectional(0.0, 0.0),
                                           child: Padding(
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     45.0, 0.0, 0.0, 0.0),
                                             child: Text(
                                               valueOrDefault<String>(
                                                 editProfileUsersRecord
-                                                    ?.username,
+                                                    .username,
                                                 'username',
                                               ),
                                               style:
@@ -558,7 +558,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                           ),
                         ),
                       ),
-                      SizedBox(
+                      const SizedBox(
                         width: 1000.0,
                         child: Divider(
                           thickness: 1.0,
@@ -572,7 +572,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                     children: [
                       Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                            const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                         child: InkWell(
                           splashColor: Colors.transparent,
                           focusColor: Colors.transparent,
@@ -582,7 +582,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             context.pushNamed(
                               SchoolWidget.routeName,
                               extra: <String, dynamic>{
-                                '__transition_info__': TransitionInfo(
+                                '__transition_info__': const TransitionInfo(
                                   hasTransition: true,
                                   transitionType:
                                       PageTransitionType.rightToLeft,
@@ -594,7 +594,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             mainAxisSize: MainAxisSize.max,
                             children: [
                               Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -635,11 +635,11 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                         ),
                                         Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   71.0, 0.0, 0.0, 0.0),
                                           child: Text(
                                             valueOrDefault<String>(
-                                              editProfileUsersRecord?.school,
+                                              editProfileUsersRecord.school,
                                               'Add you school',
                                             ),
                                             style: FlutterFlowTheme.of(context)
@@ -683,7 +683,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                           ),
                         ),
                       ),
-                      SizedBox(
+                      const SizedBox(
                         width: 1000.0,
                         child: Divider(
                           thickness: 1.0,
@@ -697,7 +697,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                     children: [
                       Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                            const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                         child: InkWell(
                           splashColor: Colors.transparent,
                           focusColor: Colors.transparent,
@@ -707,7 +707,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             context.pushNamed(
                               BioWidget.routeName,
                               extra: <String, dynamic>{
-                                '__transition_info__': TransitionInfo(
+                                '__transition_info__': const TransitionInfo(
                                   hasTransition: true,
                                   transitionType:
                                       PageTransitionType.rightToLeft,
@@ -719,7 +719,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                             mainAxisSize: MainAxisSize.max,
                             children: [
                               Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -762,15 +762,14 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                                         ),
                                         Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   98.0, 0.0, 0.0, 0.0),
                                           child: AutoSizeText(
                                             (String text) {
                                               return text.length <= 20
                                                   ? text
-                                                  : text.substring(0, 20) +
-                                                      "...";
-                                            }(editProfileUsersRecord!.bio),
+                                                  : "${text.substring(0, 20)}...";
+                                            }(editProfileUsersRecord.bio),
                                             textAlign: TextAlign.start,
                                             maxLines: 3,
                                             style: FlutterFlowTheme.of(context)
@@ -815,7 +814,7 @@ class _EditProfileWidgetState extends State<EditProfileWidget> {
                           ),
                         ),
                       ),
-                      SizedBox(
+                      const SizedBox(
                         width: 1000.0,
                         child: Divider(
                           thickness: 1.0,

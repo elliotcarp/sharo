@@ -66,15 +66,15 @@ class _RankingsWidgetState extends State<RankingsWidget>
               mainAxisSize: MainAxisSize.max,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                   child: Row(
                     mainAxisSize: MainAxisSize.max,
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 40.0, 0.0, 20.0),
                           child: Text(
                             'Rankings 🏆',
@@ -108,10 +108,10 @@ class _RankingsWidgetState extends State<RankingsWidget>
                   child: Column(
                     children: [
                       Align(
-                        alignment: Alignment(0.0, 0),
+                        alignment: const Alignment(0.0, 0),
                         child: TabBar(
                           labelColor: FlutterFlowTheme.of(context).secondary,
-                          unselectedLabelColor: Color(0xFFA09A9A),
+                          unselectedLabelColor: const Color(0xFFA09A9A),
                           labelStyle:
                               FlutterFlowTheme.of(context).titleMedium.override(
                                     font: GoogleFonts.inter(
@@ -149,7 +149,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                         .fontStyle,
                                   ),
                           indicatorColor: FlutterFlowTheme.of(context).primary,
-                          tabs: [
+                          tabs: const [
                             Tab(
                               text: 'This week',
                             ),
@@ -168,7 +168,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                           controller: _model.tabBarController,
                           children: [
                             Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
+                              padding: const EdgeInsetsDirectional.fromSTEB(
                                   0.0, 10.0, 0.0, 0.0),
                               child: StreamBuilder<List<LeaderboardRecord>>(
                                 stream: queryLeaderboardRecord(
@@ -214,7 +214,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                           listViewLeaderboardRecordList[
                                               listViewIndex];
                                       return Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             16.0, 4.0, 16.0, 8.0),
                                         child: Container(
                                           width: double.infinity,
@@ -222,7 +222,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                           decoration: BoxDecoration(
                                             color: FlutterFlowTheme.of(context)
                                                 .secondaryBackground,
-                                            boxShadow: [
+                                            boxShadow: const [
                                               BoxShadow(
                                                 blurRadius: 4.0,
                                                 color: Color(0x32000000),
@@ -235,7 +235,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                             borderRadius:
                                                 BorderRadius.circular(8.0),
                                             border: Border.all(
-                                              color: Color(0xFF9F9FA3),
+                                              color: const Color(0xFF9F9FA3),
                                               width: valueOrDefault<double>(
                                                 (String friendId,
                                                         String currentUserUid) {
@@ -255,7 +255,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                             mainAxisSize: MainAxisSize.min,
                                             children: [
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         10.0, 0.0, 0.0, 0.0),
                                                 child: InkWell(
@@ -282,7 +282,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                       }.withoutNulls,
                                                       extra: <String, dynamic>{
                                                         '__transition_info__':
-                                                            TransitionInfo(
+                                                            const TransitionInfo(
                                                           hasTransition: true,
                                                           transitionType:
                                                               PageTransitionType
@@ -316,7 +316,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                               ),
                                               Expanded(
                                                 child: Padding(
-                                                  padding: EdgeInsetsDirectional
+                                                  padding: const EdgeInsetsDirectional
                                                       .fromSTEB(
                                                           12.0, 0.0, 0.0, 0.0),
                                                   child: Column(
@@ -351,7 +351,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                             extra: <String,
                                                                 dynamic>{
                                                               '__transition_info__':
-                                                                  TransitionInfo(
+                                                                  const TransitionInfo(
                                                                 hasTransition:
                                                                     true,
                                                                 transitionType:
@@ -396,7 +396,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                       ),
                                                       Padding(
                                                         padding:
-                                                            EdgeInsetsDirectional
+                                                            const EdgeInsetsDirectional
                                                                 .fromSTEB(
                                                                     0.0,
                                                                     4.0,
@@ -440,7 +440,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                 ),
                                               ),
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         0.0, 0.0, 15.0, 0.0),
                                                 child: Text(
@@ -489,7 +489,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                               ),
                             ),
                             Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
+                              padding: const EdgeInsetsDirectional.fromSTEB(
                                   0.0, 10.0, 0.0, 0.0),
                               child: StreamBuilder<List<LeaderboardRecord>>(
                                 stream: queryLeaderboardRecord(
@@ -529,7 +529,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                           listViewLeaderboardRecordList[
                                               listViewIndex];
                                       return Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             16.0, 4.0, 16.0, 8.0),
                                         child: Container(
                                           width: double.infinity,
@@ -537,7 +537,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                           decoration: BoxDecoration(
                                             color: FlutterFlowTheme.of(context)
                                                 .secondaryBackground,
-                                            boxShadow: [
+                                            boxShadow: const [
                                               BoxShadow(
                                                 blurRadius: 4.0,
                                                 color: Color(0x32000000),
@@ -550,7 +550,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                             borderRadius:
                                                 BorderRadius.circular(8.0),
                                             border: Border.all(
-                                              color: Color(0xFF9F9FA3),
+                                              color: const Color(0xFF9F9FA3),
                                               width: valueOrDefault<double>(
                                                 (String friendId,
                                                         String currentUserUid) {
@@ -570,7 +570,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                             mainAxisSize: MainAxisSize.min,
                                             children: [
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         10.0, 0.0, 0.0, 0.0),
                                                 child: InkWell(
@@ -597,7 +597,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                       }.withoutNulls,
                                                       extra: <String, dynamic>{
                                                         '__transition_info__':
-                                                            TransitionInfo(
+                                                            const TransitionInfo(
                                                           hasTransition: true,
                                                           transitionType:
                                                               PageTransitionType
@@ -631,7 +631,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                               ),
                                               Expanded(
                                                 child: Padding(
-                                                  padding: EdgeInsetsDirectional
+                                                  padding: const EdgeInsetsDirectional
                                                       .fromSTEB(
                                                           12.0, 0.0, 0.0, 0.0),
                                                   child: Column(
@@ -666,7 +666,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                             extra: <String,
                                                                 dynamic>{
                                                               '__transition_info__':
-                                                                  TransitionInfo(
+                                                                  const TransitionInfo(
                                                                 hasTransition:
                                                                     true,
                                                                 transitionType:
@@ -711,7 +711,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                       ),
                                                       Padding(
                                                         padding:
-                                                            EdgeInsetsDirectional
+                                                            const EdgeInsetsDirectional
                                                                 .fromSTEB(
                                                                     0.0,
                                                                     4.0,
@@ -761,7 +761,7 @@ class _RankingsWidgetState extends State<RankingsWidget>
                                                 ),
                                               ),
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         0.0, 0.0, 15.0, 0.0),
                                                 child: Text(
@@ -818,11 +818,11 @@ class _RankingsWidgetState extends State<RankingsWidget>
               ],
             ),
             Align(
-              alignment: AlignmentDirectional(0.0, 1.0),
+              alignment: const AlignmentDirectional(0.0, 1.0),
               child: wrapWithModel(
                 model: _model.navbarModel,
                 updateCallback: () => safeSetState(() {}),
-                child: NavbarWidget(
+                child: const NavbarWidget(
                   page: 'Rankings',
                 ),
               ),

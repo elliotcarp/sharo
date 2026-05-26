@@ -101,7 +101,7 @@ class _SchoolWidgetState extends State<SchoolWidget> {
                         },
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             30.0, 30.0, 0.0, 40.0),
                         child: Text(
                           'School',
@@ -128,9 +128,9 @@ class _SchoolWidgetState extends State<SchoolWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 20.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -175,7 +175,7 @@ class _SchoolWidgetState extends State<SchoolWidget> {
                       ),
                     ],
                   ),
-                  Container(
+                  SizedBox(
                     width: 360.0,
                     child: TextFormField(
                       controller: _model.schoolInputTextController ??=

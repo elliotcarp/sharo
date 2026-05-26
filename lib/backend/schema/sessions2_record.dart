@@ -10,9 +10,9 @@ import '/flutter_flow/flutter_flow_util.dart';
 
 class Sessions2Record extends FirestoreRecord {
   Sessions2Record._(
-    DocumentReference reference,
-    Map<String, dynamic> data,
-  ) : super(reference, data) {
+    super.reference,
+    super.data,
+  ) {
     _initializeFields();
   }
 

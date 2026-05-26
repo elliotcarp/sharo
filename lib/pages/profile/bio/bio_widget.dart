@@ -101,7 +101,7 @@ class _BioWidgetState extends State<BioWidget> {
                         },
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             30.0, 30.0, 0.0, 40.0),
                         child: Text(
                           'Bio',
@@ -128,9 +128,9 @@ class _BioWidgetState extends State<BioWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 20.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -173,7 +173,7 @@ class _BioWidgetState extends State<BioWidget> {
                       ),
                     ],
                   ),
-                  Container(
+                  SizedBox(
                     width: 360.0,
                     child: TextFormField(
                       controller: _model.bioInputTextController ??=

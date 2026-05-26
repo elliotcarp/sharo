@@ -55,12 +55,12 @@ class _SessionWidgetState extends State<SessionWidget> {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 10.0, 200.0),
+      padding: const EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 10.0, 200.0),
       child: Container(
         width: 350.0,
         decoration: BoxDecoration(
           color: FlutterFlowTheme.of(context).primary,
-          borderRadius: BorderRadius.only(
+          borderRadius: const BorderRadius.only(
             topLeft: Radius.circular(24.0),
             topRight: Radius.circular(24.0),
             bottomLeft: Radius.circular(24.0),
@@ -71,7 +71,7 @@ class _SessionWidgetState extends State<SessionWidget> {
           ),
         ),
         child: StreamBuilder<Sessions2Record>(
-          stream: Sessions2Record.getDocument(widget!.sessionref!),
+          stream: Sessions2Record.getDocument(widget.sessionref!),
           builder: (context, snapshot) {
             // Customize what your widget looks like when it's loading.
             if (!snapshot.hasData) {
@@ -96,13 +96,13 @@ class _SessionWidgetState extends State<SessionWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               20.0, 0.0, 0.0, 0.0),
                           child: ClipRRect(
                             borderRadius: BorderRadius.circular(24.0),
@@ -122,14 +122,14 @@ class _SessionWidgetState extends State<SessionWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           child: Column(
                             mainAxisSize: MainAxisSize.max,
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Align(
-                                alignment: AlignmentDirectional(-1.0, 0.0),
+                                alignment: const AlignmentDirectional(-1.0, 0.0),
                                 child: Text(
                                   columnSessions2Record.sessionDisplayName,
                                   textAlign: TextAlign.start,
@@ -190,9 +190,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                           ),
                         ),
                         Align(
-                          alignment: AlignmentDirectional(0.0, 0.0),
+                          alignment: const AlignmentDirectional(0.0, 0.0),
                           child: Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 0.0, 15.0, 0.0),
                             child: FlutterFlowIconButton(
                               borderRadius: 8.0,
@@ -213,12 +213,12 @@ class _SessionWidgetState extends State<SessionWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: const AlignmentDirectional(0.0, 0.0),
                     child: Stack(
-                      alignment: AlignmentDirectional(0.0, 1.0),
+                      alignment: const AlignmentDirectional(0.0, 1.0),
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 10.0, 0.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -271,9 +271,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                           ),
                         ),
                         Align(
-                          alignment: AlignmentDirectional(-1.0, 0.0),
+                          alignment: const AlignmentDirectional(-1.0, 0.0),
                           child: Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 65.0, 0.0, 0.0, 5.0),
                             child: Row(
                               mainAxisSize: MainAxisSize.min,
@@ -324,7 +324,7 @@ class _SessionWidgetState extends State<SessionWidget> {
                                   },
                                   value: columnSessions2Record.likedBy
                                       .contains(currentUserReference),
-                                  onIcon: Icon(
+                                  onIcon: const Icon(
                                     Icons.favorite_sharp,
                                     color: Color(0xFFD514C6),
                                     size: 20.0,
@@ -367,9 +367,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                           ),
                         ),
                         Align(
-                          alignment: AlignmentDirectional(1.0, 1.0),
+                          alignment: const AlignmentDirectional(1.0, 1.0),
                           child: Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 0.0, 65.0, 5.0),
                             child: FlutterFlowIconButton(
                               borderRadius: 8.0,
@@ -389,7 +389,7 @@ class _SessionWidgetState extends State<SessionWidget> {
                                     return Padding(
                                       padding: MediaQuery.viewInsetsOf(context),
                                       child: CommentsWidget(
-                                        sessions2ref: widget!.sessionref!,
+                                        sessions2ref: widget.sessionref!,
                                       ),
                                     );
                                   },
@@ -402,9 +402,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, 0.0),
+                    alignment: const AlignmentDirectional(-1.0, 0.0),
                     child: Padding(
-                      padding: EdgeInsetsDirectional.fromSTEB(
+                      padding: const EdgeInsetsDirectional.fromSTEB(
                           30.0, 10.0, 20.0, 10.0),
                       child: Text(
                         columnSessions2Record.description,
@@ -433,9 +433,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                   ),
                   if (columnSessions2Record.userId == currentUserUid)
                     Align(
-                      alignment: AlignmentDirectional(0.0, 0.0),
+                      alignment: const AlignmentDirectional(0.0, 0.0),
                       child: Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             0.0, 10.0, 0.0, 20.0),
                         child: FFButtonWidget(
                           onPressed: () async {
@@ -445,9 +445,9 @@ class _SessionWidgetState extends State<SessionWidget> {
                           text: 'Delete',
                           options: FFButtonOptions(
                             height: 40.0,
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 16.0, 0.0, 16.0, 0.0),
-                            iconPadding: EdgeInsetsDirectional.fromSTEB(
+                            iconPadding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 0.0, 0.0, 0.0),
                             color: Colors.black,
                             textStyle: FlutterFlowTheme.of(context)

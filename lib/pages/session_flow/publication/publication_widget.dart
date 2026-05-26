@@ -93,9 +93,9 @@ class _PublicationWidgetState extends State<PublicationWidget> {
             mainAxisSize: MainAxisSize.max,
             children: [
               Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -133,7 +133,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                             ClipRRect(
                               borderRadius: BorderRadius.circular(8.0),
                               child: Image.network(
-                                widget!.photoOfSession!,
+                                widget.photoOfSession!,
                                 width: 200.0,
                                 height: 200.0,
                                 fit: BoxFit.cover,
@@ -143,7 +143,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                         ),
                       ),
                       Text(
-                        'You worked ${widget!.durationofsession?.toString()}min',
+                        'You worked ${widget.durationofsession?.toString()}min',
                         maxLines: 1,
                         style: FlutterFlowTheme.of(context).titleLarge.override(
                               font: GoogleFonts.inter(
@@ -164,7 +164,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                   .fontStyle,
                             ),
                       ),
-                    ].divide(SizedBox(height: 20.0)),
+                    ].divide(const SizedBox(height: 20.0)),
                   ),
                 ),
               ),
@@ -173,14 +173,14 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 5.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 5.0),
                     child: Column(
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Align(
-                          alignment: AlignmentDirectional(-1.0, 0.0),
+                          alignment: const AlignmentDirectional(-1.0, 0.0),
                           child: Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 20.0, 0.0, 0.0, 0.0),
                             child: Text(
                               'Add description',
@@ -209,7 +209,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
                           child: TextFormField(
                             controller: _model.description2TextController,
@@ -287,7 +287,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                               filled: true,
                               fillColor: FlutterFlowTheme.of(context)
                                   .secondaryBackground,
-                              contentPadding: EdgeInsetsDirectional.fromSTEB(
+                              contentPadding: const EdgeInsetsDirectional.fromSTEB(
                                   20.0, 20.0, 20.0, 20.0),
                             ),
                             style: FlutterFlowTheme.of(context)
@@ -318,7 +318,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                 .asValidator(context),
                           ),
                         ),
-                      ].divide(SizedBox(height: 15.0)),
+                      ].divide(const SizedBox(height: 15.0)),
                     ),
                   ),
                 ],
@@ -335,7 +335,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
                     child: Column(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -345,9 +345,9 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
                             Align(
-                              alignment: AlignmentDirectional(0.0, 0.0),
+                              alignment: const AlignmentDirectional(0.0, 0.0),
                               child: Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     0.0, 0.0, 0.0, 2.0),
                                 child: Text(
                                   'Choose your subject : ',
@@ -410,19 +410,19 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                               ),
                           ],
                         ),
-                      ].divide(SizedBox(height: 10.0)),
+                      ].divide(const SizedBox(height: 10.0)),
                     ),
                   ),
                 ],
               ),
               Container(
                 height: 110.0,
-                constraints: BoxConstraints(
+                constraints: const BoxConstraints(
                   maxHeight: 150.0,
                 ),
-                decoration: BoxDecoration(),
+                decoration: const BoxDecoration(),
                 child: Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: StreamBuilder<List<Subjects2Record>>(
                     stream: querySubjects2Record(
                       parent: currentUserReference,
@@ -456,7 +456,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           final listViewSubjects2Record =
                               listViewSubjects2RecordList[listViewIndex];
                           return Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 50.0, 0.0, 50.0, 0.0),
                             child: InkWell(
                               splashColor: Colors.transparent,
@@ -469,7 +469,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                 safeSetState(() {});
                               },
                               child: AnimatedContainer(
-                                duration: Duration(milliseconds: 100),
+                                duration: const Duration(milliseconds: 100),
                                 curve: Curves.easeIn,
                                 height: 30.0,
                                 decoration: BoxDecoration(
@@ -482,16 +482,16 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                   ),
                                   borderRadius: BorderRadius.circular(0.0),
                                 ),
-                                alignment: AlignmentDirectional(-1.0, 0.0),
+                                alignment: const AlignmentDirectional(-1.0, 0.0),
                                 child: Row(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment:
                                       MainAxisAlignment.spaceBetween,
                                   children: [
                                     Align(
-                                      alignment: AlignmentDirectional(0.0, 0.0),
+                                      alignment: const AlignmentDirectional(0.0, 0.0),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             15.0, 0.0, 0.0, 0.0),
                                         child: Text(
                                           listViewSubjects2Record.name,
@@ -538,9 +538,9 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                       ),
                                     ),
                                     Align(
-                                      alignment: AlignmentDirectional(0.0, 0.0),
+                                      alignment: const AlignmentDirectional(0.0, 0.0),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             0.0, 0.0, 15.0, 0.0),
                                         child: FlutterFlowIconButton(
                                           borderRadius: 8.0,
@@ -555,7 +555,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                             FlutterFlowTheme.of(context)
                                                 .primary,
                                           ),
-                                          icon: Icon(
+                                          icon: const Icon(
                                             Icons.delete,
                                             color: Color(0xFFB42727),
                                             size: 20.0,
@@ -589,7 +589,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                   Expanded(
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       child: TextFormField(
                         controller: _model.addsubjectTextController,
                         focusNode: _model.addsubjectFocusNode,
@@ -660,7 +660,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           ),
                           filled: true,
                           fillColor: FlutterFlowTheme.of(context).primary,
-                          contentPadding: EdgeInsetsDirectional.fromSTEB(
+                          contentPadding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 16.0, 16.0, 8.0),
                         ),
                         style: FlutterFlowTheme.of(context).bodyLarge.override(
@@ -702,10 +702,10 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: const AlignmentDirectional(0.0, 0.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 16.0, 0.0),
                       child: FFButtonWidget(
                         onPressed: () async {
                           if (_model.addsubjectTextController.text != '') {
@@ -723,9 +723,9 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                         text: 'Add',
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 0.0),
                           color: Colors.black,
                           textStyle:
@@ -749,12 +749,12 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                         .fontStyle,
                                   ),
                           elevation: 0.0,
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Colors.white,
                             width: 2.0,
                           ),
                           borderRadius: BorderRadius.circular(12.0),
-                          hoverBorderSide: BorderSide(
+                          hoverBorderSide: const BorderSide(
                             color: Color(0xFF7B7B7B),
                             width: 2.0,
                           ),
@@ -768,7 +768,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                 _model.selectASubjectController,
               ),
               Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: FFButtonWidget(
                   onPressed: () async {
                     if (_model.choosensubject == '') {
@@ -781,7 +781,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                         ...mapToFirestore(
                           {
                             'totalMinutesWorked': FieldValue.increment(
-                                widget!.durationofsession!.toDouble()),
+                                widget.durationofsession!.toDouble()),
                             'totalSessionsCount': FieldValue.increment(1),
                           },
                         ),
@@ -800,13 +800,13 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                             _model.description2TextController.text, 47),
                         endedAt: getCurrentTimestamp,
                         createdAt: getCurrentTimestamp,
-                        imageURL: widget!.photoOfSession,
+                        imageURL: widget.photoOfSession,
                         likeCount: 0,
                         commentCount: 0,
                         userId: currentUserUid,
                         sessionPFP: _model.currentUser?.photoUrl,
                         sessionDisplayName: currentUserDisplayName,
-                        durationMinute: widget!.durationofsession,
+                        durationMinute: widget.durationofsession,
                       ));
                       _model.currentsession =
                           Sessions2Record.getDocumentFromData(
@@ -816,13 +816,13 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                                     _model.description2TextController.text, 47),
                                 endedAt: getCurrentTimestamp,
                                 createdAt: getCurrentTimestamp,
-                                imageURL: widget!.photoOfSession,
+                                imageURL: widget.photoOfSession,
                                 likeCount: 0,
                                 commentCount: 0,
                                 userId: currentUserUid,
                                 sessionPFP: _model.currentUser?.photoUrl,
                                 sessionDisplayName: currentUserDisplayName,
-                                durationMinute: widget!.durationofsession,
+                                durationMinute: widget.durationofsession,
                               ),
                               sessions2RecordReference);
                       // current user feed
@@ -854,7 +854,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           ...mapToFirestore(
                             {
                               'minuteworked': FieldValue.increment(
-                                  widget!.durationofsession!.toDouble()),
+                                  widget.durationofsession!.toDouble()),
                               'sessionscount': FieldValue.increment(1),
                             },
                           ),
@@ -865,7 +865,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                         await DailystatsRecord.createDoc(currentUserReference!)
                             .set(createDailystatsRecordData(
                           date: getCurrentTimestamp,
-                          minuteworked: widget!.durationofsession?.toDouble(),
+                          minuteworked: widget.durationofsession?.toDouble(),
                           sessionscount: 1,
                           weekKey: functions.getWeekKey(getCurrentTimestamp),
                           monthKey: functions.getMonthKey(getCurrentTimestamp),
@@ -887,7 +887,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                           ...mapToFirestore(
                             {
                               'weekMinutes': FieldValue.increment(
-                                  widget!.durationofsession!),
+                                  widget.durationofsession!),
                             },
                           ),
                         });
@@ -898,7 +898,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
 
                           await currentUserDocument!.selfLeaderboardRef!
                               .update(createLeaderboardRecordData(
-                            weekMinutes: widget!.durationofsession,
+                            weekMinutes: widget.durationofsession,
                             updateAt: getCurrentTimestamp,
                             totalminutes: valueOrDefault(
                                 currentUserDocument?.totalMinutesWorked, 0.0),
@@ -909,7 +909,7 @@ class _PublicationWidgetState extends State<PublicationWidget> {
 
                           await currentUserDocument!.selfLeaderboardRef!
                               .update(createLeaderboardRecordData(
-                            weekMinutes: widget!.durationofsession,
+                            weekMinutes: widget.durationofsession,
                             updateAt: getCurrentTimestamp,
                             totalminutes: valueOrDefault(
                                 currentUserDocument?.totalMinutesWorked, 0.0),
@@ -926,17 +926,17 @@ class _PublicationWidgetState extends State<PublicationWidget> {
                     safeSetState(() {});
                   },
                   text: 'Post',
-                  icon: Icon(
+                  icon: const Icon(
                     Icons.add,
                     size: 15.0,
                   ),
                   options: FFButtonOptions(
                     height: 40.0,
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                     iconAlignment: IconAlignment.end,
                     iconPadding:
-                        EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 0.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 0.0, 0.0),
                     color: Colors.white,
                     textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                           font: GoogleFonts.inter(

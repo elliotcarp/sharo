@@ -106,7 +106,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 20.0),
                           child: FlutterFlowIconButton(
                             borderRadius: 8.0,
@@ -123,7 +123,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 30.0, 0.0, 40.0),
                           child: Text(
                             'WorkApp',
@@ -150,7 +150,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 20.0),
                           child: FlutterFlowIconButton(
                             borderRadius: 8.0,
@@ -170,13 +170,13 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                       child: Row(
                         mainAxisSize: MainAxisSize.max,
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Align(
-                            alignment: AlignmentDirectional(0.0, 0.0),
+                            alignment: const AlignmentDirectional(0.0, 0.0),
                             child: Container(
                               width: 350.0,
                               height: 40.0,
@@ -186,21 +186,21 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                 borderRadius: BorderRadius.circular(20.0),
                               ),
                               child: Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: Row(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [
                                     Align(
                                       alignment:
-                                          AlignmentDirectional(-1.0, 0.0),
+                                          const AlignmentDirectional(-1.0, 0.0),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             25.0, 0.0, 0.0, 0.0),
-                                        child: Container(
+                                        child: SizedBox(
                                           width: 270.0,
                                           child: Autocomplete<String>(
-                                            initialValue: TextEditingValue(),
+                                            initialValue: const TextEditingValue(),
                                             optionsBuilder: (textEditingValue) {
                                               if (textEditingValue.text == '') {
                                                 return const Iterable<
@@ -253,7 +253,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                                   .bodyMedium
                                                                   .fontStyle,
                                                         ),
-                                                textHighlightStyle: TextStyle(),
+                                                textHighlightStyle: const TextStyle(),
                                                 elevation: 4.0,
                                                 optionBackgroundColor:
                                                     FlutterFlowTheme.of(context)
@@ -291,7 +291,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                 onChanged: (_) =>
                                                     EasyDebounce.debounce(
                                                   '_model.searchFriendsTextController',
-                                                  Duration(milliseconds: 2000),
+                                                  const Duration(milliseconds: 2000),
                                                   () async {
                                                     safeSetState(() {
                                                       _model.simpleSearchResults =
@@ -304,9 +304,9 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                                           record,
                                                                           [
                                                                     record
-                                                                        .username!,
+                                                                        .username,
                                                                     record
-                                                                        .displayName!
+                                                                        .displayName
                                                                   ]),
                                                             )
                                                             .toList(),
@@ -317,7 +317,6 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                               .map((r) =>
                                                                   r.object)
                                                               .toList();
-                                                      ;
                                                     });
                                                     _model.searchActive = true;
                                                     safeSetState(() {});
@@ -392,7 +391,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                       ),
                                                   enabledBorder:
                                                       OutlineInputBorder(
-                                                    borderSide: BorderSide(
+                                                    borderSide: const BorderSide(
                                                       color: Color(0x00000000),
                                                       width: 1.0,
                                                     ),
@@ -402,7 +401,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                   ),
                                                   focusedBorder:
                                                       OutlineInputBorder(
-                                                    borderSide: BorderSide(
+                                                    borderSide: const BorderSide(
                                                       color: Color(0x00000000),
                                                       width: 1.0,
                                                     ),
@@ -486,9 +485,9 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                       ),
                                     ),
                                     Align(
-                                      alignment: AlignmentDirectional(0.0, 0.0),
+                                      alignment: const AlignmentDirectional(0.0, 0.0),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             0.0, 0.0, 15.0, 0.0),
                                         child: FlutterFlowIconButton(
                                           borderRadius: 8.0,
@@ -523,7 +522,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                     ),
                     if (_model.searchActive == true)
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             15.0, 0.0, 0.0, 15.0),
                         child: Row(
                           mainAxisSize: MainAxisSize.max,
@@ -542,7 +541,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                           .bodyMedium
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFFD8C9C9),
+                                    color: const Color(0xFFD8C9C9),
                                     letterSpacing: 0.0,
                                     fontWeight: FlutterFlowTheme.of(context)
                                         .bodyMedium
@@ -552,7 +551,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                         .fontStyle,
                                   ),
                             ),
-                          ].divide(SizedBox(width: 125.0)),
+                          ].divide(const SizedBox(width: 125.0)),
                         ),
                       ),
                     if (!_model.searchActive!)
@@ -568,7 +567,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                             itemBuilder: (context, nosearchIndex) {
                               final nosearchItem = nosearch[nosearchIndex];
                               return Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     16.0, 4.0, 16.0, 8.0),
                                 child: Container(
                                   width: double.infinity,
@@ -576,7 +575,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                   decoration: BoxDecoration(
                                     color: FlutterFlowTheme.of(context)
                                         .secondaryBackground,
-                                    boxShadow: [
+                                    boxShadow: const [
                                       BoxShadow(
                                         blurRadius: 4.0,
                                         color: Color(0x32000000),
@@ -589,7 +588,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                     borderRadius: BorderRadius.circular(8.0),
                                   ),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         8.0, 0.0, 8.0, 0.0),
                                     child: Row(
                                       mainAxisSize: MainAxisSize.max,
@@ -612,7 +611,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                               }.withoutNulls,
                                               extra: <String, dynamic>{
                                                 '__transition_info__':
-                                                    TransitionInfo(
+                                                    const TransitionInfo(
                                                   hasTransition: true,
                                                   transitionType:
                                                       PageTransitionType
@@ -643,7 +642,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                         Expanded(
                                           child: Padding(
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     12.0, 0.0, 0.0, 0.0),
                                             child: Column(
                                               mainAxisSize: MainAxisSize.max,
@@ -689,7 +688,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                   children: [
                                                     Padding(
                                                       padding:
-                                                          EdgeInsetsDirectional
+                                                          const EdgeInsetsDirectional
                                                               .fromSTEB(
                                                                   0.0,
                                                                   4.0,
@@ -757,7 +756,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                           textAlign:
                                                               TextAlign.center,
                                                         ),
-                                                        duration: Duration(
+                                                        duration: const Duration(
                                                             milliseconds: 1500),
                                                         backgroundColor:
                                                             FlutterFlowTheme.of(
@@ -827,7 +826,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                             textAlign: TextAlign
                                                                 .center,
                                                           ),
-                                                          duration: Duration(
+                                                          duration: const Duration(
                                                               milliseconds:
                                                                   3600),
                                                           backgroundColor:
@@ -899,10 +898,10 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                             width: 70.0,
                                             height: 36.0,
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 0.0, 0.0, 0.0),
                                             iconPadding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 0.0, 0.0, 0.0),
                                             color: FlutterFlowTheme.of(context)
                                                 .primary,
@@ -931,13 +930,13 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                               .fontStyle,
                                                     ),
                                             elevation: 2.0,
-                                            borderSide: BorderSide(
+                                            borderSide: const BorderSide(
                                               color: Colors.transparent,
                                               width: 1.0,
                                             ),
                                             borderRadius:
                                                 BorderRadius.circular(8.0),
-                                            disabledColor: Color(0xFF09DC34),
+                                            disabledColor: const Color(0xFF09DC34),
                                             disabledTextColor:
                                                 FlutterFlowTheme.of(context)
                                                     .secondary,
@@ -965,7 +964,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                             itemBuilder: (context, nosearchIndex) {
                               final nosearchItem = nosearch[nosearchIndex];
                               return Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     16.0, 4.0, 16.0, 8.0),
                                 child: Container(
                                   width: double.infinity,
@@ -973,7 +972,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                   decoration: BoxDecoration(
                                     color: FlutterFlowTheme.of(context)
                                         .secondaryBackground,
-                                    boxShadow: [
+                                    boxShadow: const [
                                       BoxShadow(
                                         blurRadius: 4.0,
                                         color: Color(0x32000000),
@@ -986,7 +985,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                     borderRadius: BorderRadius.circular(8.0),
                                   ),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         8.0, 0.0, 8.0, 0.0),
                                     child: Row(
                                       mainAxisSize: MainAxisSize.max,
@@ -1009,7 +1008,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                               }.withoutNulls,
                                               extra: <String, dynamic>{
                                                 '__transition_info__':
-                                                    TransitionInfo(
+                                                    const TransitionInfo(
                                                   hasTransition: true,
                                                   transitionType:
                                                       PageTransitionType
@@ -1040,7 +1039,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                         Expanded(
                                           child: Padding(
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     12.0, 0.0, 0.0, 0.0),
                                             child: Column(
                                               mainAxisSize: MainAxisSize.max,
@@ -1086,7 +1085,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                   children: [
                                                     Padding(
                                                       padding:
-                                                          EdgeInsetsDirectional
+                                                          const EdgeInsetsDirectional
                                                               .fromSTEB(
                                                                   0.0,
                                                                   4.0,
@@ -1154,7 +1153,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                           textAlign:
                                                               TextAlign.center,
                                                         ),
-                                                        duration: Duration(
+                                                        duration: const Duration(
                                                             milliseconds: 1500),
                                                         backgroundColor:
                                                             FlutterFlowTheme.of(
@@ -1224,7 +1223,7 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                             textAlign: TextAlign
                                                                 .center,
                                                           ),
-                                                          duration: Duration(
+                                                          duration: const Duration(
                                                               milliseconds:
                                                                   3600),
                                                           backgroundColor:
@@ -1293,10 +1292,10 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                             width: 70.0,
                                             height: 36.0,
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 0.0, 0.0, 0.0),
                                             iconPadding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 0.0, 0.0, 0.0),
                                             color: FlutterFlowTheme.of(context)
                                                 .primary,
@@ -1325,13 +1324,13 @@ class _AddFriendsWidgetState extends State<AddFriendsWidget> {
                                                               .fontStyle,
                                                     ),
                                             elevation: 2.0,
-                                            borderSide: BorderSide(
+                                            borderSide: const BorderSide(
                                               color: Colors.transparent,
                                               width: 1.0,
                                             ),
                                             borderRadius:
                                                 BorderRadius.circular(8.0),
-                                            disabledColor: Color(0xFF18E170),
+                                            disabledColor: const Color(0xFF18E170),
                                           ),
                                         ),
                                       ],

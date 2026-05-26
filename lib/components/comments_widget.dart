@@ -68,15 +68,15 @@ class _CommentsWidgetState extends State<CommentsWidget> {
   @override
   Widget build(BuildContext context) {
     return Align(
-      alignment: AlignmentDirectional(0.0, 1.0),
+      alignment: const AlignmentDirectional(0.0, 1.0),
       child: Padding(
-        padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 2.0, 0.0),
+        padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 2.0, 0.0),
         child: Container(
           width: double.infinity,
           height: 400.0,
           decoration: BoxDecoration(
             color: FlutterFlowTheme.of(context).primary,
-            borderRadius: BorderRadius.only(
+            borderRadius: const BorderRadius.only(
               topLeft: Radius.circular(24.0),
               topRight: Radius.circular(24.0),
             ),
@@ -85,21 +85,21 @@ class _CommentsWidgetState extends State<CommentsWidget> {
               width: 1.0,
             ),
           ),
-          alignment: AlignmentDirectional(0.0, -1.0),
+          alignment: const AlignmentDirectional(0.0, -1.0),
           child: Align(
-            alignment: AlignmentDirectional(0.0, -1.0),
+            alignment: const AlignmentDirectional(0.0, -1.0),
             child: Stack(
-              alignment: AlignmentDirectional(0.0, 0.0),
+              alignment: const AlignmentDirectional(0.0, 0.0),
               children: [
                 Align(
-                  alignment: AlignmentDirectional(0.0, 1.0),
+                  alignment: const AlignmentDirectional(0.0, 1.0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     children: [
                       Align(
-                        alignment: AlignmentDirectional(0.0, -1.0),
+                        alignment: const AlignmentDirectional(0.0, -1.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               4.0, 10.0, 4.0, 15.0),
                           child: Row(
                             mainAxisSize: MainAxisSize.max,
@@ -163,14 +163,14 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                       ),
                       Flexible(
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 70.0),
                           child: StreamBuilder<List<CommentsRecord>>(
                             stream: queryCommentsRecord(
                               queryBuilder: (commentsRecord) => commentsRecord
                                   .where(
                                     'sessionRef',
-                                    isEqualTo: widget!.sessions2ref,
+                                    isEqualTo: widget.sessions2ref,
                                   )
                                   .orderBy('createdAt', descending: true),
                             ),
@@ -207,7 +207,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                     mainAxisSize: MainAxisSize.max,
                                     children: [
                                       Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             10.0, 0.0, 0.0, 10.0),
                                         child: StreamBuilder<UsersRecord>(
                                           stream: UsersRecord.getDocument(
@@ -249,7 +249,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                   children: [
                                                     Padding(
                                                       padding:
-                                                          EdgeInsetsDirectional
+                                                          const EdgeInsetsDirectional
                                                               .fromSTEB(
                                                                   0.0,
                                                                   0.0,
@@ -348,7 +348,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                       children: [
                                                         Align(
                                                           alignment:
-                                                              AlignmentDirectional(
+                                                              const AlignmentDirectional(
                                                                   0.0, 0.0),
                                                           child: Row(
                                                             mainAxisSize:
@@ -450,14 +450,14 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                               ),
                                                               Padding(
                                                                 padding:
-                                                                    EdgeInsetsDirectional
+                                                                    const EdgeInsetsDirectional
                                                                         .fromSTEB(
                                                                             15.0,
                                                                             0.0,
                                                                             0.0,
                                                                             0.0),
                                                                 child: Text(
-                                                                  '${dateTimeFormat("relative", listViewCommentsCommentsRecord.createdAt)}',
+                                                                  dateTimeFormat("relative", listViewCommentsCommentsRecord.createdAt),
                                                                   style: FlutterFlowTheme.of(
                                                                           context)
                                                                       .bodyMedium
@@ -470,7 +470,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                               .bodyMedium
                                                                               .fontStyle,
                                                                         ),
-                                                                        color: Color(
+                                                                        color: const Color(
                                                                             0xFFC7C7C7),
                                                                         letterSpacing:
                                                                             0.0,
@@ -487,7 +487,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                         ),
                                                         Align(
                                                           alignment:
-                                                              AlignmentDirectional(
+                                                              const AlignmentDirectional(
                                                                   0.0, 0.0),
                                                           child: Text(
                                                             listViewCommentsCommentsRecord
@@ -597,9 +597,9 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                                 false)
                                                                         ? FlutterFlowTheme.of(context)
                                                                             .secondary
-                                                                        : Color(
+                                                                        : const Color(
                                                                             0xFF919191),
-                                                                    Color(
+                                                                    const Color(
                                                                         0xFF919191),
                                                                   ),
                                                                   letterSpacing:
@@ -623,7 +623,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                   ],
                                                 ),
                                                 Padding(
-                                                  padding: EdgeInsetsDirectional
+                                                  padding: const EdgeInsetsDirectional
                                                       .fromSTEB(
                                                           0.0, 0.0, 15.0, 0.0),
                                                   child: Row(
@@ -660,7 +660,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                           _model.usersession2 =
                                                               await Sessions2Record
                                                                   .getDocumentOnce(
-                                                                      widget!
+                                                                      widget
                                                                           .sessions2ref!);
                                                           // NewLike
 
@@ -678,7 +678,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                 .usersession2
                                                                 ?.imageURL,
                                                             sessionReference:
-                                                                widget!
+                                                                widget
                                                                     .sessions2ref,
                                                           ));
 
@@ -705,7 +705,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                             .likedBy
                                                             .contains(
                                                                 currentUserReference),
-                                                        onIcon: Icon(
+                                                        onIcon: const Icon(
                                                           Icons.favorite_sharp,
                                                           color:
                                                               Color(0xFFD514C6),
@@ -768,10 +768,10 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                       ),
                                       Align(
                                         alignment:
-                                            AlignmentDirectional(0.0, 0.0),
+                                            const AlignmentDirectional(0.0, 0.0),
                                         child: Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   40.0, 0.0, 0.0, 0.0),
                                           child: StreamBuilder<
                                               List<AnswersRecord>>(
@@ -822,7 +822,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                           listViewAnswerIndex];
                                                   return Padding(
                                                     padding:
-                                                        EdgeInsetsDirectional
+                                                        const EdgeInsetsDirectional
                                                             .fromSTEB(15.0, 0.0,
                                                                 0.0, 10.0),
                                                     child: StreamBuilder<
@@ -869,7 +869,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                       .max,
                                                               children: [
                                                                 Padding(
-                                                                  padding: EdgeInsetsDirectional
+                                                                  padding: const EdgeInsetsDirectional
                                                                       .fromSTEB(
                                                                           0.0,
                                                                           0.0,
@@ -981,7 +981,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                   children: [
                                                                     Align(
                                                                       alignment:
-                                                                          AlignmentDirectional(
+                                                                          const AlignmentDirectional(
                                                                               0.0,
                                                                               0.0),
                                                                       child:
@@ -1052,15 +1052,15 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                                   ),
                                                                             ),
                                                                             Padding(
-                                                                              padding: EdgeInsetsDirectional.fromSTEB(15.0, 0.0, 0.0, 0.0),
+                                                                              padding: const EdgeInsetsDirectional.fromSTEB(15.0, 0.0, 0.0, 0.0),
                                                                               child: Text(
-                                                                                '${dateTimeFormat("relative", listViewAnswerAnswersRecord.createdAt)}',
+                                                                                dateTimeFormat("relative", listViewAnswerAnswersRecord.createdAt),
                                                                                 style: FlutterFlowTheme.of(context).bodyMedium.override(
                                                                                       font: GoogleFonts.inter(
                                                                                         fontWeight: FontWeight.w200,
                                                                                         fontStyle: FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                                                                                       ),
-                                                                                      color: Color(0xFFC7C7C7),
+                                                                                      color: const Color(0xFFC7C7C7),
                                                                                       letterSpacing: 0.0,
                                                                                       fontWeight: FontWeight.w200,
                                                                                       fontStyle: FlutterFlowTheme.of(context).bodyMedium.fontStyle,
@@ -1073,7 +1073,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                     ),
                                                                     Align(
                                                                       alignment:
-                                                                          AlignmentDirectional(
+                                                                          const AlignmentDirectional(
                                                                               0.0,
                                                                               0.0),
                                                                       child:
@@ -1157,8 +1157,8 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                                 fontStyle: FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                                                                               ),
                                                                               color: valueOrDefault<Color>(
-                                                                                (_model.selectedAnswerRef == listViewAnswerAnswersRecord.reference) && (_model.isananswer == true) ? FlutterFlowTheme.of(context).secondary : Color(0xFF919191),
-                                                                                Color(0xFF919191),
+                                                                                (_model.selectedAnswerRef == listViewAnswerAnswersRecord.reference) && (_model.isananswer == true) ? FlutterFlowTheme.of(context).secondary : const Color(0xFF919191),
+                                                                                const Color(0xFF919191),
                                                                               ),
                                                                               letterSpacing: 0.0,
                                                                               fontWeight: FlutterFlowTheme.of(context).bodyMedium.fontWeight,
@@ -1174,7 +1174,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                             ),
                                                             Padding(
                                                               padding:
-                                                                  EdgeInsetsDirectional
+                                                                  const EdgeInsetsDirectional
                                                                       .fromSTEB(
                                                                           0.0,
                                                                           0.0,
@@ -1214,7 +1214,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                       });
                                                                       _model.usersession3 =
                                                                           await Sessions2Record.getDocumentOnce(
-                                                                              widget!.sessions2ref!);
+                                                                              widget.sessions2ref!);
 
                                                                       await NewLikesRecord.createDoc(_model
                                                                               .usersession2!
@@ -1229,7 +1229,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                             .usersession3
                                                                             ?.imageURL,
                                                                         sessionReference:
-                                                                            widget!.sessions2ref,
+                                                                            widget.sessions2ref,
                                                                       ));
 
                                                                       await _model
@@ -1256,7 +1256,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                                                         .contains(
                                                                             currentUserReference),
                                                                     onIcon:
-                                                                        Icon(
+                                                                        const Icon(
                                                                       Icons
                                                                           .favorite_sharp,
                                                                       color: Color(
@@ -1334,13 +1334,13 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                   ),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             10.0, 0.0, 0.0, 25.0),
                         child: StreamBuilder<UsersRecord>(
                           stream:
@@ -1384,11 +1384,11 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                       ),
                       Expanded(
                         child: Align(
-                          alignment: AlignmentDirectional(0.0, 1.0),
+                          alignment: const AlignmentDirectional(0.0, 1.0),
                           child: Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 15.0, 0.0, 0.0, 0.0),
-                            child: Container(
+                            child: SizedBox(
                               width: 270.0,
                               child: TextFormField(
                                 controller: _model.commentsFieldTextController,
@@ -1528,9 +1528,9 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.77, 0.93),
+                        alignment: const AlignmentDirectional(0.77, 0.93),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 10.0, 15.0),
                           child: FlutterFlowIconButton(
                             borderColor: FlutterFlowTheme.of(context).primary,
@@ -1545,13 +1545,11 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                             ),
                             onPressed: () async {
                               if (_model.commentsFieldTextController.text !=
-                                      null &&
-                                  _model.commentsFieldTextController.text !=
                                       '') {
                                 // session of user
                                 _model.sessionofuser =
                                     await Sessions2Record.getDocumentOnce(
-                                        widget!.sessions2ref!);
+                                        widget.sessions2ref!);
                                 if (_model.isananswer == true) {
                                   // Answers
 
@@ -1576,7 +1574,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                     content:
                                         _model.commentsFieldTextController.text,
                                     sessionPic: _model.sessionofuser?.imageURL,
-                                    sessionReference: widget!.sessions2ref,
+                                    sessionReference: widget.sessions2ref,
                                   ));
                                   safeSetState(() {
                                     _model.commentsFieldTextController?.clear();
@@ -1592,7 +1590,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                   await CommentsRecord.collection
                                       .doc()
                                       .set(createCommentsRecordData(
-                                        sessionRef: widget!.sessions2ref,
+                                        sessionRef: widget.sessions2ref,
                                         createdAt: getCurrentTimestamp,
                                         commenterRef: currentUserReference,
                                         text: functions.wrapTextEveryNChars(
@@ -1609,7 +1607,7 @@ class _CommentsWidgetState extends State<CommentsWidget> {
                                     content:
                                         _model.commentsFieldTextController.text,
                                     sessionPic: _model.sessionofuser?.imageURL,
-                                    sessionReference: widget!.sessions2ref,
+                                    sessionReference: widget.sessions2ref,
                                   ));
                                   safeSetState(() {
                                     _model.commentsFieldTextController?.clear();

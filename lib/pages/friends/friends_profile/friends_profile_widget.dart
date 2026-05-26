@@ -53,7 +53,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
   @override
   Widget build(BuildContext context) {
     return StreamBuilder<UsersRecord>(
-      stream: UsersRecord.getDocument(widget!.friendsreference!),
+      stream: UsersRecord.getDocument(widget.friendsreference!),
       builder: (context, snapshot) {
         // Customize what your widget looks like when it's loading.
         if (!snapshot.hasData) {
@@ -86,18 +86,18 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
             body: SafeArea(
               top: true,
               child: Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: Column(
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
                       child: Column(
                         mainAxisSize: MainAxisSize.max,
                         children: [
                           Align(
-                            alignment: AlignmentDirectional(-1.0, 0.0),
+                            alignment: const AlignmentDirectional(-1.0, 0.0),
                             child: FlutterFlowIconButton(
                               borderRadius: 8.0,
                               buttonSize: 40.0,
@@ -113,7 +113,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                             ),
                           ),
                           Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 0.0, 0.0, 20.0),
                             child: Text(
                               friendsProfileUsersRecord.username,
@@ -148,7 +148,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                       mainAxisAlignment: MainAxisAlignment.start,
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               50.0, 0.0, 0.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -201,7 +201,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               40.0, 0.0, 0.0, 0.0),
                           child: Column(
                             mainAxisSize: MainAxisSize.max,
@@ -234,7 +234,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                                 mainAxisSize: MainAxisSize.max,
                                 children: [
                                   Align(
-                                    alignment: AlignmentDirectional(0.0, 0.0),
+                                    alignment: const AlignmentDirectional(0.0, 0.0),
                                     child: Text(
                                       friendsProfileUsersRecord.numberOfFriends
                                           .toString(),
@@ -280,7 +280,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                                                     .bodyMedium
                                                     .fontStyle,
                                           ),
-                                          color: Color(0xFFC4BEBE),
+                                          color: const Color(0xFFC4BEBE),
                                           fontSize: 14.0,
                                           letterSpacing: 0.0,
                                           fontWeight:
@@ -302,7 +302,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
                       child: Column(
                         mainAxisSize: MainAxisSize.max,
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -310,9 +310,9 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                           if (valueOrDefault(currentUserDocument?.school, '') !=
                               '')
                             Align(
-                              alignment: AlignmentDirectional(-1.0, 0.0),
+                              alignment: const AlignmentDirectional(-1.0, 0.0),
                               child: Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     50.0, 0.0, 50.0, 0.0),
                                 child: AuthUserStreamWidget(
                                   builder: (context) => Text(
@@ -347,9 +347,9 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                             ),
                           if (friendsProfileUsersRecord.bio != '')
                             Align(
-                              alignment: AlignmentDirectional(-1.0, 0.0),
+                              alignment: const AlignmentDirectional(-1.0, 0.0),
                               child: Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     50.0, 10.0, 50.0, 0.0),
                                 child: Text(
                                   friendsProfileUsersRecord.bio,
@@ -380,9 +380,9 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                               ),
                             ),
                           Align(
-                            alignment: AlignmentDirectional(-1.0, 0.0),
+                            alignment: const AlignmentDirectional(-1.0, 0.0),
                             child: Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
+                              padding: const EdgeInsetsDirectional.fromSTEB(
                                   50.0, 10.0, 0.0, 0.0),
                               child: Text(
                                 '${friendsProfileUsersRecord.totalMinutesWorked.toString()} min of total work',
@@ -424,7 +424,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                     Expanded(
                       child: StreamBuilder<List<Sessions2Record>>(
                         stream: querySessions2Record(
-                          parent: widget!.friendsreference,
+                          parent: widget.friendsreference,
                         ),
                         builder: (context, snapshot) {
                           // Customize what your widget looks like when it's loading.
@@ -445,14 +445,14 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                               snapshot.data!;
 
                           return GridView.builder(
-                            padding: EdgeInsets.fromLTRB(
+                            padding: const EdgeInsets.fromLTRB(
                               0,
                               10.0,
                               0,
                               10.0,
                             ),
                             gridDelegate:
-                                SliverGridDelegateWithFixedCrossAxisCount(
+                                const SliverGridDelegateWithFixedCrossAxisCount(
                               crossAxisCount: 3,
                               crossAxisSpacing: 1.0,
                               mainAxisSpacing: 20.0,
@@ -464,7 +464,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                               final gridViewSessions2Record =
                                   gridViewSessions2RecordList[gridViewIndex];
                               return Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     7.0, 0.0, 7.0, 0.0),
                                 child: InkWell(
                                   splashColor: Colors.transparent,
@@ -475,7 +475,7 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                                     await showModalBottomSheet(
                                       isScrollControlled: true,
                                       backgroundColor: Colors.transparent,
-                                      barrierColor: Color(0x00FFFFFF),
+                                      barrierColor: const Color(0x00FFFFFF),
                                       useSafeArea: true,
                                       context: context,
                                       builder: (context) {
@@ -499,10 +499,10 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                                     ).then((value) => safeSetState(() {}));
                                   },
                                   child: Stack(
-                                    alignment: AlignmentDirectional(1.0, -1.0),
+                                    alignment: const AlignmentDirectional(1.0, -1.0),
                                     children: [
                                       Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             10.0, 0.0, 10.0, 0.0),
                                         child: Container(
                                           width: 100.0,
@@ -532,16 +532,16 @@ class _FriendsProfileWidgetState extends State<FriendsProfileWidget> {
                                       ),
                                       Align(
                                         alignment:
-                                            AlignmentDirectional(1.0, -1.0),
+                                            const AlignmentDirectional(1.0, -1.0),
                                         child: Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 8.0, 20.0, 0.0),
                                           child: Container(
                                             width: 40.0,
                                             height: 25.0,
                                             decoration: BoxDecoration(
-                                              color: Color(0xAE000000),
+                                              color: const Color(0xAE000000),
                                               borderRadius:
                                                   BorderRadius.circular(8.0),
                                               border: Border.all(

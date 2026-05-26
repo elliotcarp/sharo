@@ -52,7 +52,9 @@ class HomeModel extends FlutterFlowModel<HomeWidget> {
   @override
   void dispose() {
     feedController?.finish();
-    listViewStreamSubscriptions.forEach((s) => s?.cancel());
+    for (var s in listViewStreamSubscriptions) {
+      s?.cancel();
+    }
     listViewPagingController?.dispose();
 
     navbarModel.dispose();

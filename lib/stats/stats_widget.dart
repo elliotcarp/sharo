@@ -80,7 +80,7 @@ class _StatsWidgetState extends State<StatsWidget>
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -97,7 +97,7 @@ class _StatsWidgetState extends State<StatsWidget>
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(110.0, 30.0, 0.0, 40.0),
+                        const EdgeInsetsDirectional.fromSTEB(110.0, 30.0, 0.0, 40.0),
                     child: Text(
                       'Your stats',
                       style:
@@ -125,15 +125,15 @@ class _StatsWidgetState extends State<StatsWidget>
               ),
               Expanded(
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 10.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 10.0, 0.0),
                   child: Column(
                     children: [
                       Align(
-                        alignment: Alignment(0.0, 0),
+                        alignment: const Alignment(0.0, 0),
                         child: TabBar(
                           labelColor: FlutterFlowTheme.of(context).secondary,
-                          unselectedLabelColor: Color(0xFFB7B3B3),
-                          labelPadding: EdgeInsetsDirectional.fromSTEB(
+                          unselectedLabelColor: const Color(0xFFB7B3B3),
+                          labelPadding: const EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           labelStyle:
                               FlutterFlowTheme.of(context).titleMedium.override(
@@ -172,7 +172,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                         .fontStyle,
                                   ),
                           indicatorColor: FlutterFlowTheme.of(context).primary,
-                          tabs: [
+                          tabs: const [
                             Tab(
                               text: '1 week',
                             ),
@@ -197,14 +197,14 @@ class _StatsWidgetState extends State<StatsWidget>
                               mainAxisSize: MainAxisSize.max,
                               children: [
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 15.0, 0.0, 0.0),
                                     child: Text(
                                       'You worked ${valueOrDefault<String>(
                                         _model.selfleaderboard?.weekMinutes
-                                            ?.toString(),
+                                            .toString(),
                                         '0',
                                       )} min this week',
                                       style: FlutterFlowTheme.of(context)
@@ -236,9 +236,9 @@ class _StatsWidgetState extends State<StatsWidget>
                                   ),
                                 ),
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 15.0, 0.0, 0.0),
                                     child: Container(
                                       decoration: BoxDecoration(
@@ -251,7 +251,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                         ),
                                       ),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             15.0, 10.0, 15.0, 0.0),
                                         child: StreamBuilder<
                                             List<DailystatsRecord>>(
@@ -291,7 +291,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                                 chartDailystatsRecordList =
                                                 snapshot.data!;
 
-                                            return Container(
+                                            return SizedBox(
                                               width: 357.1,
                                               height: 221.9,
                                               child: FlutterFlowLineChart(
@@ -304,17 +304,17 @@ class _StatsWidgetState extends State<StatsWidget>
                                                             chartDailystatsRecordList
                                                                 .toList()),
                                                     settings: LineChartBarData(
-                                                      color: Color(0xFF6BF628),
+                                                      color: const Color(0xFF6BF628),
                                                       barWidth: 2.0,
                                                       isCurved: true,
                                                       preventCurveOverShooting:
                                                           true,
-                                                      dotData: FlDotData(
+                                                      dotData: const FlDotData(
                                                           show: false),
                                                       belowBarData: BarAreaData(
                                                         show: true,
                                                         color:
-                                                            Color(0x00000000),
+                                                            const Color(0x00000000),
                                                       ),
                                                     ),
                                                   )
@@ -329,7 +329,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                                   showGrid: true,
                                                   showBorder: false,
                                                 ),
-                                                axisBounds: AxisBounds(),
+                                                axisBounds: const AxisBounds(),
                                                 xAxisLabelInfo: AxisLabelInfo(
                                                   showLabels: true,
                                                   labelTextStyle:
@@ -362,9 +362,9 @@ class _StatsWidgetState extends State<StatsWidget>
                                   ),
                                 ),
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 15.0, 0.0, 0.0),
                                     child: Text(
                                       'You and your friends sessions this week',
@@ -397,9 +397,9 @@ class _StatsWidgetState extends State<StatsWidget>
                                   ),
                                 ),
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 15.0, 0.0, 0.0),
                                     child: Container(
                                       decoration: BoxDecoration(
@@ -412,7 +412,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                         ),
                                       ),
                                       child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
+                                        padding: const EdgeInsetsDirectional.fromSTEB(
                                             15.0, 10.0, 15.0, 0.0),
                                         child: StreamBuilder<
                                             List<LeaderboardRecord>>(
@@ -449,7 +449,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                                 chartLeaderboardRecordList =
                                                 snapshot.data!;
 
-                                            return Container(
+                                            return SizedBox(
                                               width: 357.1,
                                               height: 221.9,
                                               child: FlutterFlowBarChart(
@@ -460,7 +460,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                                             .map((d) =>
                                                                 d.weekMinutes)
                                                             .toList(),
-                                                    color: Color(0xFF6BF628),
+                                                    color: const Color(0xFF6BF628),
                                                   )
                                                 ],
                                                 xLabels:
@@ -483,7 +483,7 @@ class _StatsWidgetState extends State<StatsWidget>
                                                           .primary,
                                                   showBorder: false,
                                                 ),
-                                                axisBounds: AxisBounds(),
+                                                axisBounds: const AxisBounds(),
                                                 xAxisLabelInfo: AxisLabelInfo(
                                                   showLabels: true,
                                                   labelTextStyle: TextStyle(
@@ -515,7 +515,7 @@ class _StatsWidgetState extends State<StatsWidget>
                               ],
                             ),
                             Align(
-                              alignment: AlignmentDirectional(0.0, 0.0),
+                              alignment: const AlignmentDirectional(0.0, 0.0),
                               child: Column(
                                 mainAxisSize: MainAxisSize.max,
                                 mainAxisAlignment: MainAxisAlignment.center,
@@ -550,14 +550,14 @@ class _StatsWidgetState extends State<StatsWidget>
                               ),
                             ),
                             Align(
-                              alignment: AlignmentDirectional(0.0, 0.0),
+                              alignment: const AlignmentDirectional(0.0, 0.0),
                               child: Column(
                                 mainAxisSize: MainAxisSize.max,
                                 children: [
                                   Align(
-                                    alignment: AlignmentDirectional(-1.0, 0.0),
+                                    alignment: const AlignmentDirectional(-1.0, 0.0),
                                     child: Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0.0, 15.0, 0.0, 0.0),
                                       child: AuthUserStreamWidget(
                                         builder: (context) => Text(

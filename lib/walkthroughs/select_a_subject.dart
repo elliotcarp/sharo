@@ -24,7 +24,7 @@ List<TargetFocus> createWalkthroughTargets(BuildContext context) => [
         contents: [
           TargetContent(
             align: ContentAlign.top,
-            builder: (context, __) => ChooseASubjectWidget(),
+            builder: (context, __) => const ChooseASubjectWidget(),
           ),
         ],
       ),
@@ -39,7 +39,7 @@ List<TargetFocus> createWalkthroughTargets(BuildContext context) => [
         contents: [
           TargetContent(
             align: ContentAlign.top,
-            builder: (context, __) => AddASubjectWidget(),
+            builder: (context, __) => const AddASubjectWidget(),
           ),
         ],
       ),

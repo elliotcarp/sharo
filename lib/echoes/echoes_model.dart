@@ -32,7 +32,9 @@ class EchoesModel extends FlutterFlowModel<EchoesWidget> {
 
   @override
   void dispose() {
-    gridViewStreamSubscriptions.forEach((s) => s?.cancel());
+    for (var s in gridViewStreamSubscriptions) {
+      s?.cancel();
+    }
     gridViewPagingController?.dispose();
   }
 

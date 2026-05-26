@@ -104,7 +104,7 @@ class _HomeWidgetState extends State<HomeWidget> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 60.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 60.0, 0.0, 0.0),
                   child: Row(
                     mainAxisSize: MainAxisSize.max,
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -118,22 +118,22 @@ class _HomeWidgetState extends State<HomeWidget> {
                           context.pushNamed(
                             ActivitiesWidget.routeName,
                             extra: <String, dynamic>{
-                              '__transition_info__': TransitionInfo(
+                              '__transition_info__': const TransitionInfo(
                                 hasTransition: true,
                                 transitionType: PageTransitionType.rightToLeft,
                               ),
                             },
                           );
                         },
-                        child: Container(
+                        child: SizedBox(
                           width: 40.0,
                           child: Stack(
-                            alignment: AlignmentDirectional(-1.0, 0.0),
+                            alignment: const AlignmentDirectional(-1.0, 0.0),
                             children: [
                               Align(
-                                alignment: AlignmentDirectional(0.0, 0.0),
+                                alignment: const AlignmentDirectional(0.0, 0.0),
                                 child: Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                  padding: const EdgeInsetsDirectional.fromSTEB(
                                       0.0, 0.0, 0.0, 20.0),
                                   child: FlutterFlowIconButton(
                                     borderRadius: 8.0,
@@ -149,7 +149,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                       context.pushNamed(
                                         ActivitiesWidget.routeName,
                                         extra: <String, dynamic>{
-                                          '__transition_info__': TransitionInfo(
+                                          '__transition_info__': const TransitionInfo(
                                             hasTransition: true,
                                             transitionType:
                                                 PageTransitionType.rightToLeft,
@@ -166,16 +166,16 @@ class _HomeWidgetState extends State<HomeWidget> {
                                       0) !=
                                   0)
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 0.0, 0.0, 20.0),
                                     child: AuthUserStreamWidget(
                                       builder: (context) => Container(
                                         width: 18.0,
                                         height: 18.0,
                                         decoration: BoxDecoration(
-                                          color: Color(0xFFB81F1F),
+                                          color: const Color(0xFFB81F1F),
                                           borderRadius:
                                               BorderRadius.circular(24.0),
                                         ),
@@ -194,7 +194,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                   0)
                                                 Align(
                                                   alignment:
-                                                      AlignmentDirectional(
+                                                      const AlignmentDirectional(
                                                           0.0, 0.0),
                                                   child: Text(
                                                     valueOrDefault(
@@ -277,13 +277,13 @@ class _HomeWidgetState extends State<HomeWidget> {
                         onTap: () async {
                           context.pushNamed(AddFriendsWidget.routeName);
                         },
-                        child: Container(
+                        child: SizedBox(
                           width: 40.0,
                           child: Stack(
-                            alignment: AlignmentDirectional(-1.0, 0.0),
+                            alignment: const AlignmentDirectional(-1.0, 0.0),
                             children: [
                               Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     0.0, 0.0, 5.0, 0.0),
                                 child: FlutterFlowIconButton(
                                   borderRadius: 8.0,
@@ -315,7 +315,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                 Flexible(
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 64.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 64.0),
                     child:
                         PagedListView<DocumentSnapshot<Object?>?, FeedRecord>(
                       pagingController: _model.setListViewController(
@@ -381,7 +381,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                 mainAxisSize: MainAxisSize.max,
                                 children: [
                                   Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0.0, 30.0, 0.0, 0.0),
                                     child: Row(
                                       mainAxisSize: MainAxisSize.max,
@@ -390,7 +390,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                       children: [
                                         Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   15.0, 0.0, 0.0, 0.0),
                                           child: Row(
                                             mainAxisSize: MainAxisSize.max,
@@ -418,7 +418,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                     }.withoutNulls,
                                                     extra: <String, dynamic>{
                                                       '__transition_info__':
-                                                          TransitionInfo(
+                                                          const TransitionInfo(
                                                         hasTransition: true,
                                                         transitionType:
                                                             PageTransitionType
@@ -450,7 +450,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                 ),
                                               ),
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         10.0, 0.0, 0.0, 0.0),
                                                 child: Column(
@@ -461,7 +461,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                   children: [
                                                     Align(
                                                       alignment:
-                                                          AlignmentDirectional(
+                                                          const AlignmentDirectional(
                                                               -1.0, 0.0),
                                                       child: Text(
                                                         columnSessions2Record
@@ -549,14 +549,14 @@ class _HomeWidgetState extends State<HomeWidget> {
                                     ),
                                   ),
                                   Stack(
-                                    alignment: AlignmentDirectional(-1.0, 1.0),
+                                    alignment: const AlignmentDirectional(-1.0, 1.0),
                                     children: [
                                       Align(
                                         alignment:
-                                            AlignmentDirectional(0.0, 0.0),
+                                            const AlignmentDirectional(0.0, 0.0),
                                         child: Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 10.0, 0.0, 0.0),
                                           child: ClipRRect(
                                             borderRadius:
@@ -585,9 +585,9 @@ class _HomeWidgetState extends State<HomeWidget> {
                                         children: [
                                           Align(
                                             alignment:
-                                                AlignmentDirectional(1.0, 1.0),
+                                                const AlignmentDirectional(1.0, 1.0),
                                             child: Padding(
-                                              padding: EdgeInsetsDirectional
+                                              padding: const EdgeInsetsDirectional
                                                   .fromSTEB(
                                                       0.0, 0.0, 0.0, 10.0),
                                               child: FlutterFlowIconButton(
@@ -638,7 +638,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                             mainAxisSize: MainAxisSize.min,
                                             children: [
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         0.0, 0.0, 0.0, 10.0),
                                                 child: ToggleIcon(
@@ -706,7 +706,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                       .likedBy
                                                       .contains(
                                                           currentUserReference),
-                                                  onIcon: Icon(
+                                                  onIcon: const Icon(
                                                     Icons.favorite_sharp,
                                                     color: Color(0xFFD514C6),
                                                     size: 24.0,
@@ -721,7 +721,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                 ),
                                               ),
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         0.0, 0.0, 0.0, 5.0),
                                                 child: AnimatedDefaultTextStyle(
@@ -752,7 +752,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                                                                 .bodyMedium
                                                                 .fontStyle,
                                                       ),
-                                                  duration: Duration(
+                                                  duration: const Duration(
                                                       milliseconds: 150),
                                                   curve: Curves.bounceOut,
                                                   child: Text(
@@ -767,14 +767,14 @@ class _HomeWidgetState extends State<HomeWidget> {
                                               ),
                                             ],
                                           ),
-                                        ].divide(SizedBox(width: 245.0)),
+                                        ].divide(const SizedBox(width: 245.0)),
                                       ),
                                     ],
                                   ),
                                   Align(
-                                    alignment: AlignmentDirectional(-1.0, 0.0),
+                                    alignment: const AlignmentDirectional(-1.0, 0.0),
                                     child: Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           20.0, 10.0, 20.0, 0.0),
                                       child: Text(
                                         columnSessions2Record.description,
@@ -820,11 +820,11 @@ class _HomeWidgetState extends State<HomeWidget> {
               ],
             ),
             Align(
-              alignment: AlignmentDirectional(0.0, 1.0),
+              alignment: const AlignmentDirectional(0.0, 1.0),
               child: wrapWithModel(
                 model: _model.navbarModel,
                 updateCallback: () => safeSetState(() {}),
-                child: NavbarWidget(
+                child: const NavbarWidget(
                   page: 'Home',
                 ),
               ).addWalkthrough(
@@ -838,13 +838,13 @@ class _HomeWidgetState extends State<HomeWidget> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: const AlignmentDirectional(0.0, 0.0),
                     child: Column(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Align(
-                          alignment: AlignmentDirectional(0.0, 0.0),
+                          alignment: const AlignmentDirectional(0.0, 0.0),
                           child: Icon(
                             Icons.notifications_off,
                             color: FlutterFlowTheme.of(context).secondary,
@@ -852,7 +852,7 @@ class _HomeWidgetState extends State<HomeWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 5.0, 0.0, 5.0),
                           child: Text(
                             'No session yet',

@@ -42,7 +42,7 @@ class _AddASubjectWidgetState extends State<AddASubjectWidget> {
   @override
   Widget build(BuildContext context) {
     return Align(
-      alignment: AlignmentDirectional(0.0, -1.0),
+      alignment: const AlignmentDirectional(0.0, -1.0),
       child: Container(
         width: 350.0,
         height: 50.0,
@@ -85,7 +85,7 @@ class _AddASubjectWidgetState extends State<AddASubjectWidget> {
                         FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                   ),
             ),
-          ].divide(SizedBox(width: 95.0)),
+          ].divide(const SizedBox(width: 95.0)),
         ),
       ),
     );

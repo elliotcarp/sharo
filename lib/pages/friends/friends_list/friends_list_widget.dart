@@ -64,7 +64,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -81,7 +81,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(115.0, 30.0, 0.0, 40.0),
+                        const EdgeInsetsDirectional.fromSTEB(115.0, 30.0, 0.0, 40.0),
                     child: Text(
                       'Friends',
                       style:
@@ -138,7 +138,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                       final listViewFriendsRecord =
                           listViewFriendsRecordList[listViewIndex];
                       return Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             16.0, 4.0, 16.0, 8.0),
                         child: StreamBuilder<UsersRecord>(
                           stream: UsersRecord.getDocument(
@@ -176,7 +176,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                             .primaryText,
                                       ),
                                     ),
-                                    duration: Duration(milliseconds: 4000),
+                                    duration: const Duration(milliseconds: 4000),
                                     backgroundColor:
                                         FlutterFlowTheme.of(context).secondary,
                                   ),
@@ -191,7 +191,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                     ),
                                   }.withoutNulls,
                                   extra: <String, dynamic>{
-                                    '__transition_info__': TransitionInfo(
+                                    '__transition_info__': const TransitionInfo(
                                       hasTransition: true,
                                       transitionType:
                                           PageTransitionType.rightToLeft,
@@ -205,7 +205,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                 decoration: BoxDecoration(
                                   color: FlutterFlowTheme.of(context)
                                       .secondaryBackground,
-                                  boxShadow: [
+                                  boxShadow: const [
                                     BoxShadow(
                                       blurRadius: 4.0,
                                       color: Color(0x32000000),
@@ -218,7 +218,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                   borderRadius: BorderRadius.circular(8.0),
                                 ),
                                 child: Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                  padding: const EdgeInsetsDirectional.fromSTEB(
                                       8.0, 0.0, 8.0, 0.0),
                                   child: Row(
                                     mainAxisSize: MainAxisSize.max,
@@ -243,7 +243,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                                 ),
                                               ),
                                               duration:
-                                                  Duration(milliseconds: 4000),
+                                                  const Duration(milliseconds: 4000),
                                               backgroundColor:
                                                   FlutterFlowTheme.of(context)
                                                       .secondary,
@@ -262,7 +262,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                             }.withoutNulls,
                                             extra: <String, dynamic>{
                                               '__transition_info__':
-                                                  TransitionInfo(
+                                                  const TransitionInfo(
                                                 hasTransition: true,
                                                 transitionType:
                                                     PageTransitionType
@@ -293,7 +293,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                       Expanded(
                                         child: Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   12.0, 0.0, 0.0, 0.0),
                                           child: Column(
                                             mainAxisSize: MainAxisSize.max,
@@ -341,7 +341,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                                 children: [
                                                   Padding(
                                                     padding:
-                                                        EdgeInsetsDirectional
+                                                        const EdgeInsetsDirectional
                                                             .fromSTEB(0.0, 4.0,
                                                                 0.0, 0.0),
                                                     child: Text(
@@ -451,10 +451,10 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                           width: 70.0,
                                           height: 36.0,
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 0.0),
                                           iconPadding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 0.0),
                                           color: FlutterFlowTheme.of(context)
                                               .primary,
@@ -482,7 +482,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                                                         .fontStyle,
                                               ),
                                           elevation: 2.0,
-                                          borderSide: BorderSide(
+                                          borderSide: const BorderSide(
                                             color: Colors.transparent,
                                             width: 1.0,
                                           ),
@@ -504,13 +504,13 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
               ),
               if (valueOrDefault(currentUserDocument?.numberOfFriends, 0) == 0)
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: AuthUserStreamWidget(
                     builder: (context) => Column(
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Align(
-                          alignment: AlignmentDirectional(0.0, 0.0),
+                          alignment: const AlignmentDirectional(0.0, 0.0),
                           child: Icon(
                             Icons.notifications_off,
                             color: FlutterFlowTheme.of(context).secondary,
@@ -518,7 +518,7 @@ class _FriendsListWidgetState extends State<FriendsListWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 5.0, 0.0, 5.0),
                           child: Text(
                             'No friends yet',

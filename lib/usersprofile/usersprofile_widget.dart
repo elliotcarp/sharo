@@ -51,7 +51,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
   @override
   Widget build(BuildContext context) {
     return StreamBuilder<UsersRecord>(
-      stream: UsersRecord.getDocument(widget!.usersRef!),
+      stream: UsersRecord.getDocument(widget.usersRef!),
       builder: (context, snapshot) {
         // Customize what your widget looks like when it's loading.
         if (!snapshot.hasData) {
@@ -84,7 +84,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
             body: SafeArea(
               top: true,
               child: Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: Column(
                   mainAxisSize: MainAxisSize.max,
                   children: [
@@ -92,7 +92,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Align(
-                          alignment: AlignmentDirectional(-1.0, 0.0),
+                          alignment: const AlignmentDirectional(-1.0, 0.0),
                           child: FlutterFlowIconButton(
                             borderRadius: 8.0,
                             buttonSize: 40.0,
@@ -108,7 +108,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 20.0),
                           child: Text(
                             usersprofileUsersRecord.username,
@@ -141,10 +141,9 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.start,
                       children: [
-                        if (usersprofileUsersRecord.photoUrl != null &&
-                            usersprofileUsersRecord.photoUrl != '')
+                        if (usersprofileUsersRecord.photoUrl != '')
                           Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 50.0, 0.0, 0.0, 0.0),
                             child: InkWell(
                               splashColor: Colors.transparent,
@@ -198,7 +197,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                             ),
                           ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               40.0, 0.0, 0.0, 0.0),
                           child: Column(
                             mainAxisSize: MainAxisSize.max,
@@ -231,7 +230,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                                 mainAxisSize: MainAxisSize.max,
                                 children: [
                                   Align(
-                                    alignment: AlignmentDirectional(0.0, 0.0),
+                                    alignment: const AlignmentDirectional(0.0, 0.0),
                                     child: Text(
                                       valueOrDefault<String>(
                                         usersprofileUsersRecord.numberOfFriends
@@ -280,7 +279,7 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                                                     .bodyMedium
                                                     .fontStyle,
                                           ),
-                                          color: Color(0xFFC4BEBE),
+                                          color: const Color(0xFFC4BEBE),
                                           fontSize: 14.0,
                                           letterSpacing: 0.0,
                                           fontWeight:
@@ -302,17 +301,16 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                     ),
                     Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 15.0, 0.0, 0.0),
                       child: Column(
                         mainAxisSize: MainAxisSize.max,
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                         children: [
-                          if (usersprofileUsersRecord.school != null &&
-                              usersprofileUsersRecord.school != '')
+                          if (usersprofileUsersRecord.school != '')
                             Align(
-                              alignment: AlignmentDirectional(-1.0, 0.0),
+                              alignment: const AlignmentDirectional(-1.0, 0.0),
                               child: Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     50.0, 0.0, 50.0, 0.0),
                                 child: Text(
                                   usersprofileUsersRecord.school,
@@ -341,12 +339,11 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                                 ),
                               ),
                             ),
-                          if (usersprofileUsersRecord.bio != null &&
-                              usersprofileUsersRecord.bio != '')
+                          if (usersprofileUsersRecord.bio != '')
                             Align(
-                              alignment: AlignmentDirectional(-1.0, 0.0),
+                              alignment: const AlignmentDirectional(-1.0, 0.0),
                               child: Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     50.0, 10.0, 50.0, 0.0),
                                 child: Text(
                                   usersprofileUsersRecord.bio,
@@ -377,9 +374,9 @@ class _UsersprofileWidgetState extends State<UsersprofileWidget> {
                               ),
                             ),
                           Align(
-                            alignment: AlignmentDirectional(-1.0, 0.0),
+                            alignment: const AlignmentDirectional(-1.0, 0.0),
                             child: Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
+                              padding: const EdgeInsetsDirectional.fromSTEB(
                                   50.0, 10.0, 0.0, 0.0),
                               child: Text(
                                 '${usersprofileUsersRecord.totalMinutesWorked.toString()} min of total work',

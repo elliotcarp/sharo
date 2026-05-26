@@ -78,7 +78,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -100,7 +100,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
                     child: Text(
                       'Friends',
                       style:
@@ -126,7 +126,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -147,16 +147,16 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                       currentUserDocument?.hasfriendsrequest, false) ==
                   false)
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
                     child: AuthUserStreamWidget(
                       builder: (context) => Column(
                         mainAxisSize: MainAxisSize.max,
                         children: [
                           Align(
-                            alignment: AlignmentDirectional(0.0, 0.0),
+                            alignment: const AlignmentDirectional(0.0, 0.0),
                             child: Icon(
                               Icons.notifications_off,
                               color: FlutterFlowTheme.of(context).secondary,
@@ -164,7 +164,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                             ),
                           ),
                           Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 5.0, 0.0, 5.0),
                             child: Text(
                               'No new requests',
@@ -216,10 +216,10 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                       currentUserDocument?.hasfriendsrequest, false) ==
                   true)
                 Align(
-                  alignment: AlignmentDirectional(-1.0, 0.0),
+                  alignment: const AlignmentDirectional(-1.0, 0.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
+                        const EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
                     child: AuthUserStreamWidget(
                       builder: (context) => Text(
                         'Friends requests',
@@ -233,7 +233,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                                  color: Color(0xFFB8B8B8),
+                                  color: const Color(0xFFB8B8B8),
                                   fontSize: 14.0,
                                   letterSpacing: 0.0,
                                   fontWeight: FlutterFlowTheme.of(context)
@@ -251,10 +251,10 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                       currentUserDocument?.hasfriendsrequest, false) ==
                   false)
                 Align(
-                  alignment: AlignmentDirectional(-1.0, 0.0),
+                  alignment: const AlignmentDirectional(-1.0, 0.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
+                        const EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
                     child: AuthUserStreamWidget(
                       builder: (context) => Text(
                         'Past friends requests',
@@ -268,7 +268,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                                  color: Color(0xFFB8B8B8),
+                                  color: const Color(0xFFB8B8B8),
                                   fontSize: 14.0,
                                   letterSpacing: 0.0,
                                   fontWeight: FlutterFlowTheme.of(context)
@@ -321,17 +321,17 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                             friendsRequestsFriendsRequestRecordList[
                                 friendsRequestsIndex];
                         return Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 4.0, 16.0, 8.0),
                           child: Container(
                             width: double.infinity,
-                            constraints: BoxConstraints(
+                            constraints: const BoxConstraints(
                               minHeight: 55.0,
                             ),
                             decoration: BoxDecoration(
                               color: FlutterFlowTheme.of(context)
                                   .secondaryBackground,
-                              boxShadow: [
+                              boxShadow: const [
                                 BoxShadow(
                                   blurRadius: 4.0,
                                   color: Color(0x32000000),
@@ -344,7 +344,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                               borderRadius: BorderRadius.circular(8.0),
                             ),
                             child: Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
+                              padding: const EdgeInsetsDirectional.fromSTEB(
                                   8.0, 0.0, 8.0, 0.0),
                               child: Row(
                                 mainAxisSize: MainAxisSize.max,
@@ -389,7 +389,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                   ),
                                   Expanded(
                                     child: Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           12.0, 0.0, 0.0, 0.0),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
@@ -400,7 +400,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                         children: [
                                           Padding(
                                             padding:
-                                                EdgeInsetsDirectional.fromSTEB(
+                                                const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 5.0, 0.0, 0.0),
                                             child: InkWell(
                                               splashColor: Colors.transparent,
@@ -461,7 +461,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                             mainAxisSize: MainAxisSize.max,
                                             children: [
                                               Padding(
-                                                padding: EdgeInsetsDirectional
+                                                padding: const EdgeInsetsDirectional
                                                     .fromSTEB(
                                                         0.0, 4.0, 0.0, 5.0),
                                                 child: Text(
@@ -644,10 +644,10 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                     options: FFButtonOptions(
                                       width: 70.0,
                                       height: 36.0,
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0.0, 0.0, 0.0, 0.0),
                                       iconPadding:
-                                          EdgeInsetsDirectional.fromSTEB(
+                                          const EdgeInsetsDirectional.fromSTEB(
                                               0.0, 0.0, 0.0, 0.0),
                                       color:
                                           FlutterFlowTheme.of(context).primary,
@@ -671,7 +671,7 @@ class _FriendsrequestsWidgetState extends State<FriendsrequestsWidget> {
                                                     .fontStyle,
                                           ),
                                       elevation: 2.0,
-                                      borderSide: BorderSide(
+                                      borderSide: const BorderSide(
                                         color: Colors.transparent,
                                         width: 1.0,
                                       ),

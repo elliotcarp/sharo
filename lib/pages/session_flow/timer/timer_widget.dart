@@ -66,9 +66,9 @@ class _TimerWidgetState extends State<TimerWidget> {
             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             children: [
               Align(
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 50.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 50.0, 0.0, 0.0),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
@@ -76,7 +76,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                         width: 330.0,
                         height: 630.0,
                         decoration: BoxDecoration(
-                          boxShadow: [
+                          boxShadow: const [
                             BoxShadow(
                               blurRadius: 30.0,
                               color: Color(0xFF1C19D8),
@@ -87,7 +87,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                               spreadRadius: 25.0,
                             )
                           ],
-                          gradient: LinearGradient(
+                          gradient: const LinearGradient(
                             colors: [
                               Color(0xFF1E99FE),
                               Color(0xFF6A38F5),
@@ -121,8 +121,8 @@ class _TimerWidgetState extends State<TimerWidget> {
                                             context: context,
                                             builder: (alertDialogContext) {
                                               return AlertDialog(
-                                                title: Text('End Session'),
-                                                content: Text(
+                                                title: const Text('End Session'),
+                                                content: const Text(
                                                     'Are you sure you want to end the session ?'),
                                                 actions: [
                                                   TextButton(
@@ -130,14 +130,14 @@ class _TimerWidgetState extends State<TimerWidget> {
                                                         Navigator.pop(
                                                             alertDialogContext,
                                                             false),
-                                                    child: Text('Cancel'),
+                                                    child: const Text('Cancel'),
                                                   ),
                                                   TextButton(
                                                     onPressed: () =>
                                                         Navigator.pop(
                                                             alertDialogContext,
                                                             true),
-                                                    child: Text('Confirm'),
+                                                    child: const Text('Confirm'),
                                                   ),
                                                 ],
                                               );
@@ -162,7 +162,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                                 child: Stack(
                                   children: [
                                     Align(
-                                      alignment: AlignmentDirectional(0.0, 0.0),
+                                      alignment: const AlignmentDirectional(0.0, 0.0),
                                       child: Transform.rotate(
                                         angle: 90.0 * (math.pi / 180),
                                         child: FlutterFlowTimer(
@@ -175,14 +175,15 @@ class _TimerWidgetState extends State<TimerWidget> {
                                           controller:
                                               _model.seshTimerController,
                                           updateStateInterval:
-                                              Duration(milliseconds: 1000),
+                                              const Duration(milliseconds: 1000),
                                           onChanged: (value, displayTime,
                                               shouldUpdate) {
                                             _model.seshTimerMilliseconds =
                                                 value;
                                             _model.seshTimerValue = displayTime;
-                                            if (shouldUpdate)
+                                            if (shouldUpdate) {
                                               safeSetState(() {});
+                                            }
                                           },
                                           textAlign: TextAlign.start,
                                           style: FlutterFlowTheme.of(context)
@@ -235,7 +236,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
                     Align(
-                      alignment: AlignmentDirectional(0.0, 0.0),
+                      alignment: const AlignmentDirectional(0.0, 0.0),
                       child: FFButtonWidget(
                         onPressed: () async {
                           _model.ispaused = !_model.ispaused;
@@ -249,10 +250,10 @@ class _TimerWidgetState extends State<TimerWidget> {
                         text: _model.ispaused ? 'Start' : 'Pause',
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
                           iconAlignment: IconAlignment.end,
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           color: Colors.white,
                           textStyle:
@@ -275,7 +276,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                                         .fontStyle,
                                   ),
                           elevation: 0.0,
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Colors.white,
                             width: 2.0,
                           ),
@@ -284,25 +285,25 @@ class _TimerWidgetState extends State<TimerWidget> {
                       ),
                     ),
                     Align(
-                      alignment: AlignmentDirectional(0.0, 0.0),
+                      alignment: const AlignmentDirectional(0.0, 0.0),
                       child: FFButtonWidget(
                         onPressed: () async {
                           var confirmDialogResponse = await showDialog<bool>(
                                 context: context,
                                 builder: (alertDialogContext) {
                                   return AlertDialog(
-                                    title: Text('End Session'),
-                                    content: Text('End session'),
+                                    title: const Text('End Session'),
+                                    content: const Text('End session'),
                                     actions: [
                                       TextButton(
                                         onPressed: () => Navigator.pop(
                                             alertDialogContext, false),
-                                        child: Text('Cancel'),
+                                        child: const Text('Cancel'),
                                       ),
                                       TextButton(
                                         onPressed: () => Navigator.pop(
                                             alertDialogContext, true),
-                                        child: Text('Confirm'),
+                                        child: const Text('Confirm'),
                                       ),
                                     ],
                                   );
@@ -325,16 +326,16 @@ class _TimerWidgetState extends State<TimerWidget> {
                           }
                         },
                         text: 'End ',
-                        icon: Icon(
+                        icon: const Icon(
                           Icons.insights,
                           size: 15.0,
                         ),
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
                           iconAlignment: IconAlignment.end,
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           color: Colors.white,
                           textStyle:
@@ -357,7 +358,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                                         .fontStyle,
                                   ),
                           elevation: 0.0,
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Colors.white,
                             width: 2.0,
                           ),
@@ -365,7 +366,7 @@ class _TimerWidgetState extends State<TimerWidget> {
                         ),
                       ),
                     ),
-                  ].divide(SizedBox(height: 50.0)),
+                  ].divide(const SizedBox(height: 50.0)),
                 ),
               ),
             ],

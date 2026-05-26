@@ -191,7 +191,7 @@ List<double> yearMinutesSeriesFromDailyStats(
 
   for (final doc in dailyStatsDocs) {
     try {
-      final DateTime? date = doc.date as DateTime?;
+      final DateTime? date = doc.date;
       final num? minutes = doc.minuteworked as num?;
       if (date == null || minutes == null) continue;
 

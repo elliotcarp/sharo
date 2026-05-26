@@ -64,7 +64,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -86,7 +86,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
                     child: Text(
                       'Activities',
                       style:
@@ -112,7 +112,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -138,7 +138,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                     decoration: BoxDecoration(
                       color: FlutterFlowTheme.of(context).primary,
                     ),
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: const AlignmentDirectional(0.0, 0.0),
                     child: InkWell(
                       splashColor: Colors.transparent,
                       focusColor: Colors.transparent,
@@ -148,7 +148,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                         context.pushNamed(
                           FriendsrequestsWidget.routeName,
                           extra: <String, dynamic>{
-                            '__transition_info__': TransitionInfo(
+                            '__transition_info__': const TransitionInfo(
                               hasTransition: true,
                               transitionType: PageTransitionType.rightToLeft,
                             ),
@@ -167,7 +167,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                               borderRadius: BorderRadius.circular(12.0),
                             ),
                             child: Stack(
-                              alignment: AlignmentDirectional(0.0, 1.0),
+                              alignment: const AlignmentDirectional(0.0, 1.0),
                               children: [
                                 Icon(
                                   Icons.person_rounded,
@@ -178,13 +178,13 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                                     currentUserDocument?.hasfriendsrequest,
                                     false))
                                   Align(
-                                    alignment: AlignmentDirectional(1.0, -1.0),
+                                    alignment: const AlignmentDirectional(1.0, -1.0),
                                     child: AuthUserStreamWidget(
                                       builder: (context) => Container(
                                         width: 10.0,
                                         height: 10.0,
                                         decoration: BoxDecoration(
-                                          color: Color(0xFFDE0B0B),
+                                          color: const Color(0xFFDE0B0B),
                                           borderRadius:
                                               BorderRadius.circular(24.0),
                                         ),
@@ -195,7 +195,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                             ),
                           ),
                           Align(
-                            alignment: AlignmentDirectional(0.0, 0.0),
+                            alignment: const AlignmentDirectional(0.0, 0.0),
                             child: Text(
                               'New friends requests',
                               style: FlutterFlowTheme.of(context)
@@ -243,7 +243,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                 decoration: BoxDecoration(
                   color: FlutterFlowTheme.of(context).primary,
                 ),
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: InkWell(
                   splashColor: Colors.transparent,
                   focusColor: Colors.transparent,
@@ -253,7 +253,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                     context.pushNamed(
                       NewcommentsWidget.routeName,
                       extra: <String, dynamic>{
-                        '__transition_info__': TransitionInfo(
+                        '__transition_info__': const TransitionInfo(
                           hasTransition: true,
                           transitionType: PageTransitionType.rightToLeft,
                         ),
@@ -272,7 +272,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                           borderRadius: BorderRadius.circular(12.0),
                         ),
                         child: Stack(
-                          alignment: AlignmentDirectional(0.0, 1.0),
+                          alignment: const AlignmentDirectional(0.0, 1.0),
                           children: [
                             Icon(
                               Icons.mode_comment,
@@ -282,13 +282,13 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                             if (valueOrDefault<bool>(
                                 currentUserDocument?.hasNewComments, false))
                               Align(
-                                alignment: AlignmentDirectional(1.0, -1.0),
+                                alignment: const AlignmentDirectional(1.0, -1.0),
                                 child: AuthUserStreamWidget(
                                   builder: (context) => Container(
                                     width: 10.0,
                                     height: 10.0,
                                     decoration: BoxDecoration(
-                                      color: Color(0xFFDE0B0B),
+                                      color: const Color(0xFFDE0B0B),
                                       borderRadius: BorderRadius.circular(24.0),
                                     ),
                                   ),
@@ -298,7 +298,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Text(
                           'New comments            ',
                           style: FlutterFlowTheme.of(context)
@@ -343,7 +343,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                 decoration: BoxDecoration(
                   color: FlutterFlowTheme.of(context).primary,
                 ),
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: InkWell(
                   splashColor: Colors.transparent,
                   focusColor: Colors.transparent,
@@ -353,7 +353,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                     context.pushNamed(
                       NewSessionLikesWidget.routeName,
                       extra: <String, dynamic>{
-                        '__transition_info__': TransitionInfo(
+                        '__transition_info__': const TransitionInfo(
                           hasTransition: true,
                           transitionType: PageTransitionType.rightToLeft,
                         ),
@@ -372,7 +372,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                           borderRadius: BorderRadius.circular(12.0),
                         ),
                         child: Stack(
-                          alignment: AlignmentDirectional(0.0, 1.0),
+                          alignment: const AlignmentDirectional(0.0, 1.0),
                           children: [
                             Icon(
                               Icons.favorite_sharp,
@@ -382,13 +382,13 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                             if (valueOrDefault<bool>(
                                 currentUserDocument?.hasNewSessionLike, false))
                               Align(
-                                alignment: AlignmentDirectional(1.0, -1.0),
+                                alignment: const AlignmentDirectional(1.0, -1.0),
                                 child: AuthUserStreamWidget(
                                   builder: (context) => Container(
                                     width: 10.0,
                                     height: 10.0,
                                     decoration: BoxDecoration(
-                                      color: Color(0xFFDE0B0B),
+                                      color: const Color(0xFFDE0B0B),
                                       borderRadius: BorderRadius.circular(24.0),
                                     ),
                                   ),
@@ -398,7 +398,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Text(
                           'New  session likes        ',
                           style: FlutterFlowTheme.of(context)
@@ -443,7 +443,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                 decoration: BoxDecoration(
                   color: FlutterFlowTheme.of(context).primary,
                 ),
-                alignment: AlignmentDirectional(0.0, 0.0),
+                alignment: const AlignmentDirectional(0.0, 0.0),
                 child: InkWell(
                   splashColor: Colors.transparent,
                   focusColor: Colors.transparent,
@@ -453,7 +453,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                     context.pushNamed(
                       NewCommentsLikeWidget.routeName,
                       extra: <String, dynamic>{
-                        '__transition_info__': TransitionInfo(
+                        '__transition_info__': const TransitionInfo(
                           hasTransition: true,
                           transitionType: PageTransitionType.rightToLeft,
                         ),
@@ -472,7 +472,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                           borderRadius: BorderRadius.circular(12.0),
                         ),
                         child: Stack(
-                          alignment: AlignmentDirectional(0.0, 1.0),
+                          alignment: const AlignmentDirectional(0.0, 1.0),
                           children: [
                             Icon(
                               Icons.favorite_sharp,
@@ -482,13 +482,13 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                             if (valueOrDefault<bool>(
                                 currentUserDocument?.hasNewLikes, false))
                               Align(
-                                alignment: AlignmentDirectional(1.0, -1.0),
+                                alignment: const AlignmentDirectional(1.0, -1.0),
                                 child: AuthUserStreamWidget(
                                   builder: (context) => Container(
                                     width: 10.0,
                                     height: 10.0,
                                     decoration: BoxDecoration(
-                                      color: Color(0xFFDE0B0B),
+                                      color: const Color(0xFFDE0B0B),
                                       borderRadius: BorderRadius.circular(24.0),
                                     ),
                                   ),
@@ -498,7 +498,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Text(
                           'New comment  likes     ',
                           style: FlutterFlowTheme.of(context)
@@ -541,16 +541,16 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                       currentUserDocument?.numberOfNotifications, 0) ==
                   0)
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 100.0, 0.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 100.0, 0.0, 0.0),
                     child: AuthUserStreamWidget(
                       builder: (context) => Column(
                         mainAxisSize: MainAxisSize.max,
                         children: [
                           Align(
-                            alignment: AlignmentDirectional(0.0, 0.0),
+                            alignment: const AlignmentDirectional(0.0, 0.0),
                             child: Icon(
                               Icons.notifications_off,
                               color: FlutterFlowTheme.of(context).secondary,
@@ -558,7 +558,7 @@ class _ActivitiesWidgetState extends State<ActivitiesWidget> {
                             ),
                           ),
                           Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 5.0, 0.0, 5.0),
                             child: Text(
                               'No new activities',

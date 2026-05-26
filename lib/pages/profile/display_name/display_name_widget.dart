@@ -101,7 +101,7 @@ class _DisplayNameWidgetState extends State<DisplayNameWidget> {
                         },
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             30.0, 30.0, 0.0, 40.0),
                         child: Text(
                           'DIsplay Name',
@@ -128,9 +128,9 @@ class _DisplayNameWidgetState extends State<DisplayNameWidget> {
                         ),
                       ),
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 20.0, 0.0),
                           child: InkWell(
                             splashColor: Colors.transparent,
@@ -141,14 +141,14 @@ class _DisplayNameWidgetState extends State<DisplayNameWidget> {
                               if (_model.textController.text == '') {
                                 ScaffoldMessenger.of(context).showSnackBar(
                                   SnackBar(
-                                    content: Text(
+                                    content: const Text(
                                       'Enter a display name',
                                       style: TextStyle(
                                         color: Color(0xFFA92222),
                                       ),
                                       textAlign: TextAlign.center,
                                     ),
-                                    duration: Duration(milliseconds: 2050),
+                                    duration: const Duration(milliseconds: 2050),
                                     backgroundColor:
                                         FlutterFlowTheme.of(context).primary,
                                   ),
@@ -198,7 +198,7 @@ class _DisplayNameWidgetState extends State<DisplayNameWidget> {
                       ),
                     ],
                   ),
-                  Container(
+                  SizedBox(
                     width: 360.0,
                     child: TextFormField(
                       controller: _model.textController ??=

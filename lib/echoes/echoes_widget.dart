@@ -77,9 +77,9 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                     mainAxisSize: MainAxisSize.max,
                     children: [
                       Align(
-                        alignment: AlignmentDirectional(-1.0, 0.0),
+                        alignment: const AlignmentDirectional(-1.0, 0.0),
                         child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 20.0),
                           child: FlutterFlowIconButton(
                             borderRadius: 8.0,
@@ -97,7 +97,7 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             115.0, 30.0, 0.0, 40.0),
                         child: Text(
                           'Echoes',
@@ -130,7 +130,7 @@ class _EchoesWidgetState extends State<EchoesWidget> {
               if (_model.hassession == false)
                 Padding(
                   padding:
-                      EdgeInsetsDirectional.fromSTEB(15.0, 15.0, 15.0, 15.0),
+                      const EdgeInsetsDirectional.fromSTEB(15.0, 15.0, 15.0, 15.0),
                   child: Text(
                     'Welcome to  echoes, \nthe place where you can check \nall your sessions',
                     textAlign: TextAlign.center,
@@ -161,13 +161,13 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                       Sessions2Record.collection(currentUserReference)
                           .orderBy('createdAt', descending: true),
                       parent: currentUserReference),
-                  padding: EdgeInsets.fromLTRB(
+                  padding: const EdgeInsets.fromLTRB(
                     0,
                     10.0,
                     0,
                     10.0,
                   ),
-                  gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount: 3,
                     crossAxisSpacing: 1.0,
                     mainAxisSpacing: 20.0,
@@ -206,7 +206,7 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                           .gridViewPagingController!.itemList![gridViewIndex];
                       return Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(7.0, 0.0, 7.0, 0.0),
+                            const EdgeInsetsDirectional.fromSTEB(7.0, 0.0, 7.0, 0.0),
                         child: InkWell(
                           splashColor: Colors.transparent,
                           focusColor: Colors.transparent,
@@ -216,7 +216,7 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                             await showModalBottomSheet(
                               isScrollControlled: true,
                               backgroundColor: Colors.transparent,
-                              barrierColor: Color(0x00FFFFFF),
+                              barrierColor: const Color(0x00FFFFFF),
                               context: context,
                               builder: (context) {
                                 return GestureDetector(
@@ -237,10 +237,10 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                             ).then((value) => safeSetState(() {}));
                           },
                           child: Stack(
-                            alignment: AlignmentDirectional(1.0, -1.0),
+                            alignment: const AlignmentDirectional(1.0, -1.0),
                             children: [
                               Padding(
-                                padding: EdgeInsetsDirectional.fromSTEB(
+                                padding: const EdgeInsetsDirectional.fromSTEB(
                                     10.0, 0.0, 10.0, 0.0),
                                 child: Container(
                                   width: 100.0,
@@ -266,15 +266,15 @@ class _EchoesWidgetState extends State<EchoesWidget> {
                                 ),
                               ),
                               Align(
-                                alignment: AlignmentDirectional(1.0, -1.0),
+                                alignment: const AlignmentDirectional(1.0, -1.0),
                                 child: Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                  padding: const EdgeInsetsDirectional.fromSTEB(
                                       0.0, 8.0, 20.0, 0.0),
                                   child: Container(
                                     width: 40.0,
                                     height: 25.0,
                                     decoration: BoxDecoration(
-                                      color: Color(0xAE000000),
+                                      color: const Color(0xAE000000),
                                       borderRadius: BorderRadius.circular(8.0),
                                       border: Border.all(
                                         color: FlutterFlowTheme.of(context)

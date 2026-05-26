@@ -52,7 +52,7 @@ class _NavbarWidgetState extends State<NavbarWidget> {
       width: double.infinity,
       height: 60.0,
       decoration: BoxDecoration(
-        boxShadow: [
+        boxShadow: const [
           BoxShadow(
             blurRadius: 24.0,
             color: Color(0x339D9B9B),
@@ -63,25 +63,25 @@ class _NavbarWidgetState extends State<NavbarWidget> {
           )
         ],
         gradient: LinearGradient(
-          colors: [FlutterFlowTheme.of(context).primary, Color(0xFF1B1A1A)],
-          stops: [0.0, 1.0],
-          begin: AlignmentDirectional(1.0, 0.0),
-          end: AlignmentDirectional(-1.0, 0),
+          colors: [FlutterFlowTheme.of(context).primary, const Color(0xFF1B1A1A)],
+          stops: const [0.0, 1.0],
+          begin: const AlignmentDirectional(1.0, 0.0),
+          end: const AlignmentDirectional(-1.0, 0),
         ),
-        borderRadius: BorderRadius.only(
+        borderRadius: const BorderRadius.only(
           topLeft: Radius.circular(20.0),
           topRight: Radius.circular(20.0),
         ),
       ),
       child: Align(
-        alignment: AlignmentDirectional(0.0, 0.0),
+        alignment: const AlignmentDirectional(0.0, 0.0),
         child: Stack(
-          alignment: AlignmentDirectional(0.0, 0.0),
+          alignment: const AlignmentDirectional(0.0, 0.0),
           children: [
             Align(
-              alignment: AlignmentDirectional(0.0, 0.0),
+              alignment: const AlignmentDirectional(0.0, 0.0),
               child: Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(30.0, 0.0, 30.0, 0.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(30.0, 0.0, 30.0, 0.0),
                 child: Row(
                   mainAxisSize: MainAxisSize.max,
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -92,16 +92,16 @@ class _NavbarWidgetState extends State<NavbarWidget> {
                       fillColor: Colors.transparent,
                       icon: Icon(
                         Icons.home_outlined,
-                        color: widget!.page == 'Home'
+                        color: widget.page == 'Home'
                             ? FlutterFlowTheme.of(context).secondary
-                            : Color(0xFF949494),
+                            : const Color(0xFF949494),
                         size: 24.0,
                       ),
                       onPressed: () async {
                         context.pushNamed(
                           HomeWidget.routeName,
                           extra: <String, dynamic>{
-                            '__transition_info__': TransitionInfo(
+                            '__transition_info__': const TransitionInfo(
                               hasTransition: true,
                               transitionType: PageTransitionType.fade,
                               duration: Duration(milliseconds: 0),
@@ -116,16 +116,16 @@ class _NavbarWidgetState extends State<NavbarWidget> {
                       fillColor: Colors.transparent,
                       icon: Icon(
                         Icons.add,
-                        color: widget!.page == 'Start'
+                        color: widget.page == 'Start'
                             ? FlutterFlowTheme.of(context).secondary
-                            : Color(0xFF949494),
+                            : const Color(0xFF949494),
                         size: 24.0,
                       ),
                       onPressed: () async {
                         context.pushNamed(
                           StartWidget.routeName,
                           extra: <String, dynamic>{
-                            '__transition_info__': TransitionInfo(
+                            '__transition_info__': const TransitionInfo(
                               hasTransition: true,
                               transitionType: PageTransitionType.fade,
                               duration: Duration(milliseconds: 0),
@@ -140,16 +140,16 @@ class _NavbarWidgetState extends State<NavbarWidget> {
                       fillColor: Colors.transparent,
                       icon: Icon(
                         Icons.trending_up,
-                        color: widget!.page == 'Rankings'
+                        color: widget.page == 'Rankings'
                             ? FlutterFlowTheme.of(context).secondary
-                            : Color(0xFF949494),
+                            : const Color(0xFF949494),
                         size: 24.0,
                       ),
                       onPressed: () async {
                         context.pushNamed(
                           RankingsWidget.routeName,
                           extra: <String, dynamic>{
-                            '__transition_info__': TransitionInfo(
+                            '__transition_info__': const TransitionInfo(
                               hasTransition: true,
                               transitionType: PageTransitionType.fade,
                               duration: Duration(milliseconds: 0),
@@ -164,16 +164,16 @@ class _NavbarWidgetState extends State<NavbarWidget> {
                       fillColor: Colors.transparent,
                       icon: Icon(
                         Icons.person_rounded,
-                        color: widget!.page == 'Profile'
+                        color: widget.page == 'Profile'
                             ? FlutterFlowTheme.of(context).secondary
-                            : Color(0xFF949494),
+                            : const Color(0xFF949494),
                         size: 24.0,
                       ),
                       onPressed: () async {
                         context.pushNamed(
                           ProfileWidget.routeName,
                           extra: <String, dynamic>{
-                            '__transition_info__': TransitionInfo(
+                            '__transition_info__': const TransitionInfo(
                               hasTransition: true,
                               transitionType: PageTransitionType.fade,
                               duration: Duration(milliseconds: 0),

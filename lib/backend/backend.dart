@@ -101,7 +101,7 @@ Future<FFFirestorePage<UsersRecord>> queryUsersRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<UsersRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -113,7 +113,7 @@ Future<FFFirestorePage<UsersRecord>> queryUsersRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -183,7 +183,7 @@ Future<FFFirestorePage<FriendsRecord>> queryFriendsRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<FriendsRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -195,7 +195,7 @@ Future<FFFirestorePage<FriendsRecord>> queryFriendsRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -265,7 +265,7 @@ Future<FFFirestorePage<FriendsRequestRecord>> queryFriendsRequestRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<FriendsRequestRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -277,7 +277,7 @@ Future<FFFirestorePage<FriendsRequestRecord>> queryFriendsRequestRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -347,7 +347,7 @@ Future<FFFirestorePage<Subjects2Record>> querySubjects2RecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<Subjects2Record> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -359,7 +359,7 @@ Future<FFFirestorePage<Subjects2Record>> querySubjects2RecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -429,7 +429,7 @@ Future<FFFirestorePage<DailystatsRecord>> queryDailystatsRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<DailystatsRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -441,7 +441,7 @@ Future<FFFirestorePage<DailystatsRecord>> queryDailystatsRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -511,7 +511,7 @@ Future<FFFirestorePage<Sessions2Record>> querySessions2RecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<Sessions2Record> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -523,7 +523,7 @@ Future<FFFirestorePage<Sessions2Record>> querySessions2RecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -593,7 +593,7 @@ Future<FFFirestorePage<FeedRecord>> queryFeedRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<FeedRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -605,7 +605,7 @@ Future<FFFirestorePage<FeedRecord>> queryFeedRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -675,7 +675,7 @@ Future<FFFirestorePage<LeaderboardRecord>> queryLeaderboardRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<LeaderboardRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -687,7 +687,7 @@ Future<FFFirestorePage<LeaderboardRecord>> queryLeaderboardRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -753,7 +753,7 @@ Future<FFFirestorePage<CommentsRecord>> queryCommentsRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<CommentsRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -765,7 +765,7 @@ Future<FFFirestorePage<CommentsRecord>> queryCommentsRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -835,7 +835,7 @@ Future<FFFirestorePage<AnswersRecord>> queryAnswersRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<AnswersRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -847,7 +847,7 @@ Future<FFFirestorePage<AnswersRecord>> queryAnswersRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -917,7 +917,7 @@ Future<FFFirestorePage<NewCommentsRecord>> queryNewCommentsRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<NewCommentsRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -929,7 +929,7 @@ Future<FFFirestorePage<NewCommentsRecord>> queryNewCommentsRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -999,7 +999,7 @@ Future<FFFirestorePage<NewLikesRecord>> queryNewLikesRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<NewLikesRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -1011,7 +1011,7 @@ Future<FFFirestorePage<NewLikesRecord>> queryNewLikesRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -1081,7 +1081,7 @@ Future<FFFirestorePage<NewSessionLikeRecord>> queryNewSessionLikeRecordPage({
       if (isStream) {
         final streamSubscription =
             (page.dataStream)?.listen((List<NewSessionLikeRecord> data) {
-          data.forEach((item) {
+          for (var item in data) {
             final itemIndexes = controller.itemList!
                 .asMap()
                 .map((k, v) => MapEntry(v.reference.id, k));
@@ -1093,7 +1093,7 @@ Future<FFFirestorePage<NewSessionLikeRecord>> queryNewSessionLikeRecordPage({
                 for (var item in items) item.reference: item
               }.values.toList();
             }
-          });
+          }
         });
         streamSubscriptions?.add(streamSubscription);
       }
@@ -1219,7 +1219,7 @@ Future<FFFirestorePage<T>> queryCollectionPage<T>(
   } else {
     docSnapshot = await query.get();
   }
-  final getDocs = (QuerySnapshot s) => s.docs
+  List<T> getDocs(QuerySnapshot s) => s.docs
       .map(
         (d) => safeGet(
           () => recordBuilder(d),

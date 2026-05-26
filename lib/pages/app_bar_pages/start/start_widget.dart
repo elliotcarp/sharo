@@ -54,7 +54,7 @@ class _StartWidgetState extends State<StartWidget> {
         body: Stack(
           children: [
             Align(
-              alignment: AlignmentDirectional(0.0, 0.0),
+              alignment: const AlignmentDirectional(0.0, 0.0),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -67,14 +67,14 @@ class _StartWidgetState extends State<StartWidget> {
                         BoxShadow(
                           blurRadius: 30.0,
                           color: random_data.randomColor(),
-                          offset: Offset(
+                          offset: const Offset(
                             0.0,
                             0.0,
                           ),
                           spreadRadius: 25.0,
                         )
                       ],
-                      gradient: LinearGradient(
+                      gradient: const LinearGradient(
                         colors: [
                           Color(0xFF1E99FE),
                           Color(0xFF6A38F5),
@@ -108,7 +108,7 @@ class _StartWidgetState extends State<StartWidget> {
                             child: Stack(
                               children: [
                                 Align(
-                                  alignment: AlignmentDirectional(0.0, 0.0),
+                                  alignment: const AlignmentDirectional(0.0, 0.0),
                                   child: Text(
                                     'START',
                                     style: FlutterFlowTheme.of(context)
@@ -149,11 +149,11 @@ class _StartWidgetState extends State<StartWidget> {
               ),
             ),
             Align(
-              alignment: AlignmentDirectional(0.0, 1.0),
+              alignment: const AlignmentDirectional(0.0, 1.0),
               child: wrapWithModel(
                 model: _model.navbarModel,
                 updateCallback: () => safeSetState(() {}),
-                child: NavbarWidget(
+                child: const NavbarWidget(
                   page: 'Start',
                 ),
               ),

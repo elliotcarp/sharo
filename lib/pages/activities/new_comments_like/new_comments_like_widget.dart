@@ -65,7 +65,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                 children: [
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -87,7 +87,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 40.0),
                     child: Text(
                       'Comment like',
                       style:
@@ -113,7 +113,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                     child: FlutterFlowIconButton(
                       borderRadius: 8.0,
                       buttonSize: 40.0,
@@ -134,16 +134,16 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                       currentUserDocument?.hasNewLikes, false) ==
                   false)
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
                     child: AuthUserStreamWidget(
                       builder: (context) => Column(
                         mainAxisSize: MainAxisSize.max,
                         children: [
                           Align(
-                            alignment: AlignmentDirectional(0.0, 0.0),
+                            alignment: const AlignmentDirectional(0.0, 0.0),
                             child: Icon(
                               Icons.notifications_off,
                               color: FlutterFlowTheme.of(context).secondary,
@@ -151,7 +151,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                             ),
                           ),
                           Padding(
-                            padding: EdgeInsetsDirectional.fromSTEB(
+                            padding: const EdgeInsetsDirectional.fromSTEB(
                                 0.0, 5.0, 0.0, 5.0),
                             child: Text(
                               'No new likes',
@@ -206,10 +206,10 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                           currentUserDocument?.hasNewLikes, false) ==
                       true)
                     Align(
-                      alignment: AlignmentDirectional(-1.0, 0.0),
+                      alignment: const AlignmentDirectional(-1.0, 0.0),
                       child: Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
+                            const EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
                         child: AuthUserStreamWidget(
                           builder: (context) => Text(
                             'New comment likes',
@@ -224,7 +224,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                                  color: Color(0xFFB8B8B8),
+                                  color: const Color(0xFFB8B8B8),
                                   letterSpacing: 0.0,
                                   fontWeight: FlutterFlowTheme.of(context)
                                       .labelMedium
@@ -241,10 +241,10 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                           currentUserDocument?.hasNewLikes, false) ==
                       false)
                     Align(
-                      alignment: AlignmentDirectional(-1.0, 0.0),
+                      alignment: const AlignmentDirectional(-1.0, 0.0),
                       child: Padding(
                         padding:
-                            EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
+                            const EdgeInsetsDirectional.fromSTEB(18.0, 0.0, 0.0, 5.0),
                         child: AuthUserStreamWidget(
                           builder: (context) => Text(
                             'Past comment likes',
@@ -259,7 +259,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                                  color: Color(0xFFB8B8B8),
+                                  color: const Color(0xFFB8B8B8),
                                   letterSpacing: 0.0,
                                   fontWeight: FlutterFlowTheme.of(context)
                                       .labelMedium
@@ -308,7 +308,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                         final commentsLikeNewLikesRecord =
                             commentsLikeNewLikesRecordList[commentsLikeIndex];
                         return Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 4.0, 16.0, 8.0),
                           child: StreamBuilder<UsersRecord>(
                             stream: UsersRecord.getDocument(
@@ -334,13 +334,13 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
 
                               return Container(
                                 width: double.infinity,
-                                constraints: BoxConstraints(
+                                constraints: const BoxConstraints(
                                   minHeight: 55.0,
                                 ),
                                 decoration: BoxDecoration(
                                   color: FlutterFlowTheme.of(context)
                                       .secondaryBackground,
-                                  boxShadow: [
+                                  boxShadow: const [
                                     BoxShadow(
                                       blurRadius: 4.0,
                                       color: Color(0x32000000),
@@ -353,7 +353,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                   borderRadius: BorderRadius.circular(8.0),
                                 ),
                                 child: Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                  padding: const EdgeInsetsDirectional.fromSTEB(
                                       8.0, 0.0, 8.0, 0.0),
                                   child: Row(
                                     mainAxisSize: MainAxisSize.max,
@@ -401,7 +401,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                       Expanded(
                                         child: Padding(
                                           padding:
-                                              EdgeInsetsDirectional.fromSTEB(
+                                              const EdgeInsetsDirectional.fromSTEB(
                                                   12.0, 0.0, 0.0, 0.0),
                                           child: InkWell(
                                             splashColor: Colors.transparent,
@@ -471,7 +471,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                                     );
                                                   },
                                                   child: Text(
-                                                    '${newlikescontainerUsersRecord.displayName}',
+                                                    newlikescontainerUsersRecord.displayName,
                                                     style: FlutterFlowTheme.of(
                                                             context)
                                                         .bodyMedium
@@ -506,7 +506,7 @@ class _NewCommentsLikeWidgetState extends State<NewCommentsLikeWidget> {
                                                   ),
                                                 ),
                                                 Padding(
-                                                  padding: EdgeInsetsDirectional
+                                                  padding: const EdgeInsetsDirectional
                                                       .fromSTEB(
                                                           0.0, 4.0, 0.0, 0.0),
                                                   child: Text(

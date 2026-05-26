@@ -59,7 +59,7 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: AlignmentDirectional(0.0, 0.0),
+            alignment: const AlignmentDirectional(0.0, 0.0),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -91,7 +91,7 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
                     Align(
-                      alignment: AlignmentDirectional(0.0, 0.0),
+                      alignment: const AlignmentDirectional(0.0, 0.0),
                       child: FFButtonWidget(
                         onPressed: () async {
                           final selectedMedia = await selectMedia(
@@ -146,13 +146,12 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                             }
                           }
 
-                          if (_model.uploadedFileUrl_seshpic != null &&
-                              _model.uploadedFileUrl_seshpic != '') {
+                          if (_model.uploadedFileUrl_seshpic != '') {
                             context.pushNamed(
                               PublicationWidget.routeName,
                               queryParameters: {
                                 'durationofsession': serializeParam(
-                                  widget!.durationOfSession,
+                                  widget.durationOfSession,
                                   ParamType.int,
                                 ),
                                 'photoOfSession': serializeParam(
@@ -167,16 +166,16 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                           }
                         },
                         text: 'Open Camera',
-                        icon: Icon(
+                        icon: const Icon(
                           Icons.camera_alt,
                           size: 15.0,
                         ),
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
                           iconAlignment: IconAlignment.end,
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           color: _model.photoerror == true
                               ? FlutterFlowTheme.of(context).error
@@ -201,7 +200,7 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                                         .fontStyle,
                                   ),
                           elevation: 0.0,
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Colors.white,
                             width: 2.0,
                           ),
@@ -209,10 +208,10 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                         ),
                       ),
                     ),
-                  ].divide(SizedBox(height: 20.0)),
+                  ].divide(const SizedBox(height: 20.0)),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(0.0, 0.0),
+                  alignment: const AlignmentDirectional(0.0, 0.0),
                   child: FFButtonWidget(
                     onPressed: () async {
                       context.pushNamed(StartWidget.routeName);
@@ -221,9 +220,9 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
                       color: Colors.black,
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
@@ -253,7 +252,7 @@ class _TakeAPicWidgetState extends State<TakeAPicWidget> {
                     ),
                   ),
                 ),
-              ].divide(SizedBox(height: 125.0)),
+              ].divide(const SizedBox(height: 125.0)),
             ),
           ),
         ),
