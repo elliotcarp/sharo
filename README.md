@@ -38,7 +38,7 @@ The app enables users to monitor their study sessions, visualize productivity me
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/sharo.git
+git clone https://github.com/elliotcarp/sharo.git
 cd sharo
 flutter pub get
 flutter run
